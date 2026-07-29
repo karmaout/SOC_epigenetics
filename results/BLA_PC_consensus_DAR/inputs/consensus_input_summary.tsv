@@ -1,0 +1,12 @@
+BLA_RDS	/Users/tianq/Bioinfo/projects/SOC_epigenetics/BLA_VGLUT1.rds
+PC_RDS	/Users/tianq/Bioinfo/projects/SOC_epigenetics/PC_VGLUT1.rds
+BLA_cells	4311
+PC_cells	9241
+BLA_input_peaks	106444
+PC_input_peaks	109395
+consensus_peaks	132475
+both_region_peaks	83065
+BLA_only_peaks	23220
+PC_only_peaks	26190
+median_peak_width	896
+max_peak_width	2182

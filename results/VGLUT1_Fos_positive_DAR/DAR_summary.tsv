@@ -1,0 +1,5 @@
+region	contrast	numerator	denominator	n_libraries_numerator	n_libraries_denominator	n_peaks_total	n_peaks_tested	filter_min_count	filter_min_total_count	n_higher_numerator	n_higher_denominator	n_fdr_significant
+BLA	acquisition	P_A	U_A	3	2	106444	540	3	10	0	0	0
+BLA	retrieval	P_R	U_R	3	3	106444	3848	3	10	0	0	0
+PC	acquisition	P_A	U_A	3	3	109395	11543	3	10	0	0	0
+PC	retrieval	P_R	U_R	3	3	109395	7851	3	10	0	0	0

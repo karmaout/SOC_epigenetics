@@ -1,0 +1,8 @@
+contrast	description	n_samples	residual_df	n_peaks_total	n_peaks_tested	n_positive	n_negative	n_fdr_significant	positive_direction	negative_direction
+overall	Overall BLA vs PC	24	11	132475	109470	21952	20461	48713	Higher in BLA	Higher in PC
+P_A	Acquisition: paired	6	2	132475	98354	14478	12520	27214	Higher in BLA	Higher in PC
+U_A	Acquisition: unpaired	6	2	132475	45765	2996	1660	4665	Higher in BLA	Higher in PC
+P_R	Retrieval: paired	6	2	132475	106998	16798	15088	32250	Higher in BLA	Higher in PC
+U_R	Retrieval: unpaired	6	2	132475	49948	1912	850	2762	Higher in BLA	Higher in PC
+acquisition_interaction	Acquisition region-by-pairing interaction	12	4	132475	90184	0	2	2	Larger BLA-PC difference in P_A	Larger BLA-PC difference in U_A
+retrieval_interaction	Retrieval region-by-pairing interaction	12	4	132475	108465	0	0	0	Larger BLA-PC difference in P_R	Larger BLA-PC difference in U_R
