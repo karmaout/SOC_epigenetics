@@ -10,6 +10,9 @@ suppressPackageStartupMessages({
   library(readr)
 })
 
+script_file <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
+source(file.path(dirname(normalizePath(script_file)), "vglut1_volcano_style.R"))
+
 args <- commandArgs(trailingOnly = TRUE)
 if (length(args) != 5L) {
   stop(
@@ -299,82 +302,39 @@ for (name in names(results)) {
   write_tsv(tab, file.path(table_dir, paste0(name, "_DAR.tsv.gz")))
 }
 
-make_volcano <- function(name, tab, spec) {
-  tab$plot_y <- pmin(-log10(pmax(tab$FDR, .Machine$double.xmin)), 50)
-  tab$status <- "Not significant"
-  tab$status[
-    tab$FDR < fdr_cutoff & tab$logFC >= lfc_cutoff
-  ] <- spec$positive
-  tab$status[
-    tab$FDR < fdr_cutoff & tab$logFC <= -lfc_cutoff
-  ] <- spec$negative
-  tab$status <- factor(
-    tab$status,
-    levels = c(spec$negative, "Not significant", spec$positive)
+make_volcano <- function(name, tab, spec, limits = NULL) {
+  make_vglut1_volcano(
+    tab = tab,
+    positive_label = spec$positive,
+    negative_label = spec$negative,
+    id_column = "peak_id",
+    title = spec$title,
+    subtitle = paste0(
+      "Paired by animal; ", results[[name]]$n_samples,
+      " libraries; edgeR QL"
+    ),
+    x_label = spec$x_label,
+    fdr_cutoff = fdr_cutoff,
+    lfc_cutoff = lfc_cutoff,
+    limits = limits
   )
-
-  sig <- tab[tab$status != "Not significant", , drop = FALSE]
-  if (nrow(sig)) {
-    labels <- head(sig[order(sig$FDR, -abs(sig$logFC)), ], 12L)
-  } else {
-    labels <- head(tab[order(tab$PValue, -abs(tab$logFC)), ], 8L)
-  }
-  labels$label <- ifelse(
-    !is.na(labels$nearest_gene) & nzchar(labels$nearest_gene),
-    labels$nearest_gene,
-    labels$peak_id
-  )
-  y_max <- max(1.5, max(tab$plot_y, na.rm = TRUE) * 1.12)
-  colours <- c(
-    setNames("#2C7BB6", spec$negative),
-    "Not significant" = "grey76",
-    setNames("#D7191C", spec$positive)
-  )
-
-  ggplot(tab, aes(logFC, plot_y, colour = status)) +
-    geom_point(size = 0.65, alpha = 0.65) +
-    geom_vline(
-      xintercept = c(-lfc_cutoff, lfc_cutoff),
-      linetype = "dashed", colour = "grey45"
-    ) +
-    geom_hline(
-      yintercept = -log10(fdr_cutoff),
-      linetype = "dashed", colour = "grey45"
-    ) +
-    geom_text_repel(
-      data = labels,
-      aes(label = label),
-      size = 2.6,
-      colour = "black",
-      min.segment.length = 0,
-      max.overlaps = Inf,
-      box.padding = 0.3,
-      seed = 20260724
-    ) +
-    scale_colour_manual(values = colours, drop = FALSE) +
-    coord_cartesian(ylim = c(0, y_max)) +
-    labs(
-      title = spec$title,
-      subtitle = paste0(
-        "Paired by animal; ", results[[name]]$n_samples,
-        " libraries; edgeR QL"
-      ),
-      x = spec$x_label,
-      y = expression(-log[10]("FDR")),
-      colour = NULL
-    ) +
-    theme_classic(base_size = 11) +
-    theme(
-      plot.title = element_text(face = "bold"),
-      legend.position = "bottom",
-      legend.text = element_text(size = 8)
-    )
 }
+
+behavior_limits <- volcano_limits(lapply(results[c("P_A", "U_A", "P_R", "U_R")], `[[`, "table"))
+interaction_limits <- volcano_limits(lapply(results[c("acquisition_interaction", "retrieval_interaction")], `[[`, "table"))
+overall_limits <- volcano_limits(list(results$overall$table))
 
 plots <- list()
 for (name in names(results)) {
+  plot_limits <- if (name == "overall") {
+    overall_limits
+  } else if (grepl("interaction$", name)) {
+    interaction_limits
+  } else {
+    behavior_limits
+  }
   plots[[name]] <- make_volcano(
-    name, results[[name]]$table, contrast_specs[[name]]
+    name, results[[name]]$table, contrast_specs[[name]], plot_limits
   )
   ggsave(
     file.path(plot_dir, paste0(name, "_volcano.png")),
@@ -393,7 +353,8 @@ group_grid <- (
 ) +
   plot_annotation(
     title = "BLA versus PC differential accessibility in VGLUT1 neurons",
-    subtitle = "Behavior-specific paired comparisons"
+    subtitle = "Behavior-specific paired comparisons",
+    theme = vglut1_annotation_theme
   )
 ggsave(
   file.path(plot_dir, "behavior_specific_region_volcano_grid.png"),
@@ -407,7 +368,8 @@ ggsave(
 interaction_grid <- plots$acquisition_interaction + plots$retrieval_interaction +
   plot_annotation(
     title = "Region-by-pairing accessibility interactions",
-    subtitle = "Difference in paired-versus-unpaired BLA-PC effects"
+    subtitle = "Difference in paired-versus-unpaired BLA-PC effects",
+    theme = vglut1_annotation_theme
   )
 ggsave(
   file.path(plot_dir, "region_by_pairing_interaction_volcano_grid.png"),

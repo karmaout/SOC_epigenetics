@@ -11,6 +11,9 @@ suppressPackageStartupMessages({
   library(readr)
 })
 
+script_file <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
+source(file.path(dirname(normalizePath(script_file)), "vglut1_volcano_style.R"))
+
 options(stringsAsFactors = FALSE)
 
 args <- commandArgs(trailingOnly = TRUE)
@@ -75,69 +78,23 @@ peak_annotation <- function(obj, peak_ids) {
 }
 
 make_volcano <- function(tab, region, contrast_name, numerator, denominator,
-                         n_numerator, n_denominator) {
-  tab$plot_y <- pmin(-log10(pmax(tab$FDR, .Machine$double.xmin)), 50)
-  tab$status <- "Not significant"
-  tab$status[tab$FDR < fdr_cutoff & tab$logFC >= lfc_cutoff] <- paste0("Higher in ", numerator)
-  tab$status[tab$FDR < fdr_cutoff & tab$logFC <= -lfc_cutoff] <- paste0("Higher in ", denominator)
-  tab$status <- factor(
-    tab$status,
-    levels = c(paste0("Higher in ", denominator), "Not significant", paste0("Higher in ", numerator))
+                         n_numerator, n_denominator, limits = NULL) {
+  make_vglut1_volcano(
+    tab = tab,
+    positive_label = paste0("Higher in ", numerator),
+    negative_label = paste0("Higher in ", denominator),
+    id_column = "peak",
+    title = paste(region_labels[[region]], contrast_name),
+    subtitle = paste0(
+      numerator, " vs ", denominator,
+      " (", n_numerator, " vs ", n_denominator,
+      " libraries; pseudobulk edgeR QL)"
+    ),
+    x_label = paste0("log2 fold change (", numerator, " - ", denominator, ")"),
+    fdr_cutoff = fdr_cutoff,
+    lfc_cutoff = lfc_cutoff,
+    limits = limits
   )
-
-  candidates <- tab[tab$status != "Not significant", , drop = FALSE]
-  if (nrow(candidates)) {
-    candidates <- candidates[order(candidates$FDR, -abs(candidates$logFC)), , drop = FALSE]
-    labels <- head(candidates, 12L)
-  } else {
-    labels <- head(tab[order(tab$PValue, -abs(tab$logFC)), , drop = FALSE], 8L)
-  }
-  labels$label <- ifelse(
-    !is.na(labels$nearest_gene) & nzchar(labels$nearest_gene),
-    labels$nearest_gene,
-    labels$peak
-  )
-  y_max <- max(1.5, max(tab$plot_y, na.rm = TRUE) * 1.12)
-
-  cols <- c(
-    setNames("#2C7BB6", paste0("Higher in ", denominator)),
-    "Not significant" = "grey76",
-    setNames("#D7191C", paste0("Higher in ", numerator))
-  )
-
-  ggplot(tab, aes(logFC, plot_y, colour = status)) +
-    geom_point(size = 0.7, alpha = 0.65) +
-    geom_vline(xintercept = c(-lfc_cutoff, lfc_cutoff), linetype = "dashed", colour = "grey45") +
-    geom_hline(yintercept = -log10(fdr_cutoff), linetype = "dashed", colour = "grey45") +
-    ggrepel::geom_text_repel(
-      data = labels,
-      aes(label = label),
-      size = 2.8,
-      colour = "black",
-      min.segment.length = 0,
-      max.overlaps = Inf,
-      box.padding = 0.35,
-      seed = 20260723
-    ) +
-    scale_colour_manual(values = cols, drop = FALSE) +
-    labs(
-      title = paste(region_labels[[region]], contrast_name),
-      subtitle = paste0(
-        numerator, " vs ", denominator,
-        " (", n_numerator, " vs ", n_denominator,
-        " libraries; pseudobulk edgeR QL)"
-      ),
-      x = paste0("log2 fold change (", numerator, " - ", denominator, ")"),
-      y = expression(-log[10]("FDR")),
-      colour = NULL
-    ) +
-    coord_cartesian(ylim = c(0, y_max)) +
-    theme_classic(base_size = 11) +
-    theme(
-      plot.title = element_text(face = "bold"),
-      legend.position = "bottom",
-      legend.text = element_text(size = 8)
-    )
 }
 
 run_region <- function(region, path) {
@@ -264,22 +221,6 @@ run_region <- function(region, path) {
     write_tsv(tab, output_table)
     result_tables[[contrast_name]] <- tab
 
-    p <- make_volcano(
-      tab, region, contrast_name,
-      contrast[["numerator"]], contrast[["denominator"]],
-      unname(group_n[contrast[["numerator"]]]),
-      unname(group_n[contrast[["denominator"]]])
-    )
-    result_plots[[contrast_name]] <- p
-    ggsave(
-      file.path(plots_dir, paste0(region, "_", contrast_name, "_volcano.png")),
-      p, width = 7.5, height = 6, dpi = 300, bg = "white"
-    )
-    ggsave(
-      file.path(plots_dir, paste0(region, "_", contrast_name, "_volcano.pdf")),
-      p, width = 7.5, height = 6, device = grDevices::pdf
-    )
-
     summary_rows[[contrast_name]] <- data.frame(
       region = region,
       contrast = contrast_name,
@@ -310,6 +251,36 @@ run_region <- function(region, path) {
 all_results <- lapply(names(inputs), function(region) run_region(region, inputs[[region]]))
 names(all_results) <- names(inputs)
 
+shared_limits <- volcano_limits(unlist(
+  lapply(all_results, `[[`, "tables"),
+  recursive = FALSE
+))
+for (region in names(all_results)) {
+  for (contrast_name in names(all_results[[region]]$tables)) {
+    tab <- all_results[[region]]$tables[[contrast_name]]
+    summary_row <- all_results[[region]]$summary[
+      all_results[[region]]$summary$contrast == contrast_name,
+      , drop = FALSE
+    ]
+    p <- make_volcano(
+      tab, region, contrast_name,
+      summary_row$numerator[[1]], summary_row$denominator[[1]],
+      summary_row$n_libraries_numerator[[1]],
+      summary_row$n_libraries_denominator[[1]],
+      limits = shared_limits
+    )
+    all_results[[region]]$plots[[contrast_name]] <- p
+    ggsave(
+      file.path(plots_dir, paste0(region, "_", contrast_name, "_volcano.png")),
+      p, width = 7.5, height = 6, dpi = 300, bg = "white"
+    )
+    ggsave(
+      file.path(plots_dir, paste0(region, "_", contrast_name, "_volcano.pdf")),
+      p, width = 7.5, height = 6, device = grDevices::pdf
+    )
+  }
+}
+
 summary_table <- do.call(rbind, lapply(all_results, `[[`, "summary"))
 write_tsv(summary_table, file.path(out_dir, "DAR_summary.tsv"))
 
@@ -323,7 +294,8 @@ combined <- (
     subtitle = paste0(
       "Significant: FDR < ", fdr_cutoff,
       " and |log2FC| >= ", lfc_cutoff
-    )
+    ),
+    theme = vglut1_annotation_theme
   )
 
 ggsave(
