@@ -26,6 +26,12 @@ Throughout the analysis the code writes intermediate and final files into a `res
 
 All R scripts are written to be sourced from an R session; they assume that the required data objects (e.g. `BLA` and `PC` Seurat objects) are already loaded in memory and that relative paths point to the appropriate input files.  The scripts make extensive use of the [`Seurat`](https://satijalab.org/seurat/) and [`Signac`](https://github.com/timoast/signac) frameworks for multi‑modal analysis. The pipeline combines cell-type–specific subsetting, multi-modal integration, chromatin accessibility quantification, transcription factor motif analysis, and RNA–ATAC correlation to link neuronal activity, chromatin state, and gene expression.
 
+### Software versions and analysis settings
+
+- **R and differential accessibility:** R 4.5.3, edgeR 4.8.2, and Signac 1.17.1. Differential accessibility was tested from replicate-level pseudobulk counts using edgeR's robust negative-binomial quasi-likelihood framework; P values were adjusted using the Benjamini–Hochberg procedure, with significance defined as FDR < 0.05 and |log2 fold change| >= 0.5. Signac's `ClosestFeature` was used for peak-to-gene annotation.
+- **HOMER motif enrichment:** HOMER 5.1 with its built-in known-motif database and default genomic sequence-composition-normalized background. The BLA analysis tested 325 target regions against 92,235 background regions, and the pPC analysis tested 375 target regions against 92,872 background regions. HOMER used its cumulative-binomial enrichment test; motifs with q < 0.05 were considered enriched.
+- **TOBIAS footprinting:** TOBIAS 0.17.3 with the JASPAR 2022 vertebrate database (841 motif models). BINDetect was run with a motif-matching P-value threshold of 1e-4, bound-site P-value threshold of 0.001, and motif-clustering threshold of 0.5. TOBIAS marked motifs for visualization when their differential scores were below the 5th or above the 95th percentile, or when their nominal P values were below the 5th percentile of nonzero motif P values. Nominal BINDetect P values were subsequently adjusted by the Benjamini–Hochberg procedure across all 841 motifs separately within each region-by-phase comparison; the corrected reporting rule required both the TOBIAS highlighted flag and q <= 0.05. These results represent computationally inferred motif occupancy rather than direct TF-binding measurements.
+
 
 
 ## Analysis schematic
@@ -123,4 +129,3 @@ All R scripts are written to be sourced from an R session; they assume that the 
    - `calc_pseudobulk_FRiP` aggregates FRiP2 at the library × condition level  
 
    FRiP is treated as a biologically interpretable measure of chromatin accessibility and is used directly in downstream analyses and figures.
-
