@@ -1,0 +1,4 @@
+region	lineage	lineage_key	cluster_path	n_cells_nonmissing	n_cells_weight_ge_05	total_weight
+PC	Lineage1	3__6	3 > 2 > 1 > 0 > 6	8263	8053	7959.22502043963
+PC	Lineage2	3__5	3 > 2 > 1 > 5	6335	5974	5956.69349174176
+PC	Lineage3	3__4	3 > 2 > 1 > 4	6802	6463	6379.10879941118

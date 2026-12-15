@@ -1,0 +1,13 @@
+region	lineage	endpoint	eligible	min_curve_cells	n_animals	reason
+BLA	Lineage1	mean_pseudotime	TRUE	39	12	eligible
+BLA	Lineage1	membership_fraction	TRUE	39	12	eligible
+BLA	Lineage2	mean_pseudotime	TRUE	56	12	eligible
+BLA	Lineage2	membership_fraction	TRUE	56	12	eligible
+BLA	Lineage3	mean_pseudotime	TRUE	34	12	eligible
+BLA	Lineage3	membership_fraction	TRUE	34	12	eligible
+PC	Lineage1	mean_pseudotime	TRUE	169	12	eligible
+PC	Lineage1	membership_fraction	TRUE	169	12	eligible
+PC	Lineage2	mean_pseudotime	TRUE	156	12	eligible
+PC	Lineage2	membership_fraction	TRUE	156	12	eligible
+PC	Lineage3	mean_pseudotime	TRUE	204	12	eligible
+PC	Lineage3	membership_fraction	TRUE	204	12	eligible

@@ -1,0 +1,5 @@
+BLA primary Slingshot fit
+Error in setkeyv(ans, key) : 
+  some columns are not in the data.table: [0__3]
+Calls: rbindlist ... data.table -> setkeyv -> stopf -> raise_condition -> signal
+Execution halted

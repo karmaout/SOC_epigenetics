@@ -1,0 +1,38 @@
+{
+  "regions": {
+    "BLA": {
+      "cells": 4311,
+      "animals": 12,
+      "clusters": 7,
+      "lineages": 3,
+      "cells_without_curve_membership": 0,
+      "minimum_cells_per_animal": 83,
+      "maximum_cells_per_animal": 1374
+    },
+    "PC": {
+      "cells": 9241,
+      "animals": 12,
+      "clusters": 7,
+      "lineages": 3,
+      "cells_without_curve_membership": 0,
+      "minimum_cells_per_animal": 216,
+      "maximum_cells_per_animal": 1125
+    }
+  },
+  "status": "PASS",
+  "preserved_files_verified": 7,
+  "primary_condition_tests": 36,
+  "primary_FDR_significant": 0,
+  "activity_tests_eligible": 35,
+  "activity_FDR_significant": 6,
+  "checks": [
+    "cell and animal identities",
+    "exported weights and animal summaries",
+    "regression estimates",
+    "BH corrections",
+    "exact within-phase tests",
+    "activity sign tests",
+    "trajectory stability",
+    "source hashes"
+  ]
+}

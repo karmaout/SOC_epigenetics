@@ -1,0 +1,62 @@
+R version 4.5.3 (2026-03-11)
+Platform: aarch64-apple-darwin20
+Running under: macOS 27.0.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: America/St_Johns
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] future_1.70.0      Matrix_1.7-5       data.table_1.18.4  Signac_1.17.1     
+[5] Seurat_5.5.0       SeuratObject_5.4.0 sp_2.2-1          
+
+loaded via a namespace (and not attached):
+  [1] bitops_1.0-9             deldir_2.0-4             pbapply_1.7-4           
+  [4] gridExtra_2.3            rlang_1.2.0              magrittr_2.0.5          
+  [7] RcppAnnoy_0.0.23         otel_0.2.0               matrixStats_1.5.0       
+ [10] ggridges_0.5.7           compiler_4.5.3           spatstat.geom_3.8-1     
+ [13] png_0.1-9                vctrs_0.7.3              reshape2_1.4.5          
+ [16] stringr_1.6.0            crayon_1.5.3             pkgconfig_2.0.3         
+ [19] fastmap_1.2.0            XVector_0.50.0           Rsamtools_2.26.0        
+ [22] promises_1.5.0           UCSC.utils_1.6.1         purrr_1.2.2             
+ [25] GenomeInfoDb_1.46.2      jsonlite_2.0.0           goftest_1.2-3           
+ [28] later_1.4.8              BiocParallel_1.44.0      spatstat.utils_3.2-3    
+ [31] irlba_2.3.7              parallel_4.5.3           cluster_2.1.8.2         
+ [34] R6_2.6.1                 ica_1.0-3                stringi_1.8.7           
+ [37] RColorBrewer_1.1-3       spatstat.data_3.1-9      reticulate_1.46.0       
+ [40] parallelly_1.47.0        spatstat.univar_3.2-0    GenomicRanges_1.62.1    
+ [43] lmtest_0.9-40            scattermore_1.2          RcppRoll_0.3.2          
+ [46] Seqinfo_1.0.0            Rcpp_1.1.1-1.1           tensor_1.5.1            
+ [49] future.apply_1.20.2      zoo_1.8-15               IRanges_2.44.0          
+ [52] sctransform_0.4.3        httpuv_1.6.17            splines_4.5.3           
+ [55] igraph_2.3.1             tidyselect_1.2.1         dichromat_2.0-0.1       
+ [58] abind_1.4-8              spatstat.random_3.5-0    codetools_0.2-20        
+ [61] miniUI_0.1.2             spatstat.explore_3.8-1   listenv_0.10.1          
+ [64] lattice_0.22-9           tibble_3.3.1             plyr_1.8.9              
+ [67] shiny_1.13.0             S7_0.2.2                 ROCR_1.0-12             
+ [70] Rtsne_0.17               fastDummies_1.7.6        survival_3.8-6          
+ [73] polyclip_1.10-7          fitdistrplus_1.2-6       Biostrings_2.78.0       
+ [76] pillar_1.11.1            MatrixGenerics_1.22.0    KernSmooth_2.23-26      
+ [79] stats4_4.5.3             plotly_4.12.0            generics_0.1.4          
+ [82] RcppHNSW_0.6.0           S4Vectors_0.48.1         ggplot2_4.0.3           
+ [85] sparseMatrixStats_1.22.0 scales_1.4.0             globals_0.19.1          
+ [88] xtable_1.8-8             glue_1.8.1               lazyeval_0.2.3          
+ [91] tools_4.5.3              RSpectra_0.16-2          RANN_2.6.2              
+ [94] dotCall64_1.2            fastmatch_1.1-8          cowplot_1.2.0           
+ [97] grid_4.5.3               tidyr_1.3.2              nlme_3.1-169            
+[100] patchwork_1.3.2          cli_3.6.6                spatstat.sparse_3.2-0   
+[103] spam_2.11-3              viridisLite_0.4.3        dplyr_1.2.1             
+[106] uwot_0.2.4               gtable_0.3.6             digest_0.6.39           
+[109] BiocGenerics_0.56.0      progressr_0.19.0         ggrepel_0.9.8           
+[112] htmlwidgets_1.6.4        farver_2.1.2             htmltools_0.5.9         
+[115] lifecycle_1.0.5          httr_1.4.8               mime_0.13               
+[118] MASS_7.3-65             

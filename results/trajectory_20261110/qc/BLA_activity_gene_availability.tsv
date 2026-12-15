@@ -1,0 +1,11 @@
+region	gene	available_as_RNA_symbol
+BLA	Fos	TRUE
+BLA	Fosb	TRUE
+BLA	Jun	TRUE
+BLA	Junb	FALSE
+BLA	Egr1	TRUE
+BLA	Egr2	TRUE
+BLA	Arc	TRUE
+BLA	Nr4a1	TRUE
+BLA	Npas4	TRUE
+BLA	Dusp1	FALSE

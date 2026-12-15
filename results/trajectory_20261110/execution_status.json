@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "execution": "local macOS",
+  "completed_UTC": "2026-11-10T20:28:32.355651+00:00",
+  "regions": [
+    "BLA",
+    "PC"
+  ],
+  "region_fits": 2,
+  "sensitivity_fits": 6,
+  "primary_condition_tests": 36,
+  "primary_condition_FDR_hits": 0,
+  "eligible_activity_tests": 35,
+  "activity_FDR_hits": 6,
+  "activity_hits_on_stable_trajectories": 0,
+  "PDF": "reports/pdf/SOC_exploratory_trajectory_analysis_20261110.pdf",
+  "earlier_results_recomputed": false
+}

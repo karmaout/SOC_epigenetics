@@ -1,0 +1,856 @@
+{
+  "created_UTC": "2026-11-10T20:29:06.208964+00:00",
+  "path_base": "project root",
+  "excludes": [
+    "artifact_manifest.json itself",
+    "temporary PDF render images"
+  ],
+  "n_files": 169,
+  "files": [
+    {
+      "path": "results/trajectory_20261110/REPORT.md",
+      "bytes": 11177,
+      "sha256": "03a553436a1719394557d44fa540ff3f23015448338e5bf0412cd723a6bc27c5"
+    },
+    {
+      "path": "results/trajectory_20261110/RUN_ORDER.txt",
+      "bytes": 3032,
+      "sha256": "e05fd5b35481f030dd546e2ced36d134aea7e991e2e8b729109cccb8489c2187"
+    },
+    {
+      "path": "results/trajectory_20261110/analysis_plan.json",
+      "bytes": 3105,
+      "sha256": "581c9c18246d7a3d227f1ed0dfedadc9e91bfd11e08734e7f9dfe50196939c3a"
+    },
+    {
+      "path": "results/trajectory_20261110/execution_status.json",
+      "bytes": 482,
+      "sha256": "26abcd01c90258856632f58d86abe41910733469e0fa8693abc21f790186ee1c"
+    },
+    {
+      "path": "results/trajectory_20261110/inputs/BLA_PCA_features.tsv",
+      "bytes": 67456,
+      "sha256": "c9811225d9dcc2102373d9d95300b1298692946a11b0272a7968aa09255e46dc"
+    },
+    {
+      "path": "results/trajectory_20261110/inputs/BLA_RNA_PCA.tsv",
+      "bytes": 2368605,
+      "sha256": "12e2e050a11a985fb377cffec99a4cbeb3ded7edc04f44aa12c5462279bf5c82"
+    },
+    {
+      "path": "results/trajectory_20261110/inputs/BLA_trajectory_input.rds",
+      "bytes": 1490168,
+      "sha256": "db3bb278822ac64bd82dbe5db2ed82dcdbef03e8bf960dae3144f8c118c28835"
+    },
+    {
+      "path": "results/trajectory_20261110/inputs/PC_PCA_features.tsv",
+      "bytes": 67530,
+      "sha256": "83f742634555f1f4ff74c946716835a8a53ee34f9cafea900bdaf76b43b823e7"
+    },
+    {
+      "path": "results/trajectory_20261110/inputs/PC_RNA_PCA.tsv",
+      "bytes": 5078824,
+      "sha256": "c565af00544824f1d52df1b4e6cfb872767b04b11a92e3a3d1ec078713124a5f"
+    },
+    {
+      "path": "results/trajectory_20261110/inputs/PC_trajectory_input.rds",
+      "bytes": 3167196,
+      "sha256": "fdaca995e48e0019005faea15c3878167fcacf0fe6ad6c7222d4851ed2552e00"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/BLA_preparation_sessionInfo.txt",
+      "bytes": 3929,
+      "sha256": "4a326ca70a0433dc3d0fe2d74b53cde4c808ab126d2c7d6a43ac70e76d6fb398"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/BLA_slingshot_warnings.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/BLA_trajectory_sessionInfo.txt",
+      "bytes": 2043,
+      "sha256": "a0924eba653a89df0f2f8caadd445bddde662efd989c76ea36c2f57d04257b42"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/PC_preparation_sessionInfo.txt",
+      "bytes": 3929,
+      "sha256": "4a326ca70a0433dc3d0fe2d74b53cde4c808ab126d2c7d6a43ac70e76d6fb398"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/PC_slingshot_warnings.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/PC_trajectory_sessionInfo.txt",
+      "bytes": 2043,
+      "sha256": "a0924eba653a89df0f2f8caadd445bddde662efd989c76ea36c2f57d04257b42"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/association_tests.log",
+      "bytes": 5137,
+      "sha256": "b9cd0e10883130965851b5600ee8c3c5b05081660cb995f9f71013206fff0705"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/association_tests_attempt1.log",
+      "bytes": 287,
+      "sha256": "8ef145b38e8c6feaa84808fd674d8593b8e421603ce53de678e24d85a79cca4d"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/fit_BLA.log",
+      "bytes": 161,
+      "sha256": "6eee6644ed72aa6b0be10c5df8e8a638070af8381d263721bd11f75360219dba"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/fit_BLA_attempt1.log",
+      "bytes": 203,
+      "sha256": "2ea5eba39d2bbc1d140eed4150079752314891aa184e3d9f913fb5f4cdb4dc68"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/fit_PC.log",
+      "bytes": 156,
+      "sha256": "41202b4810008d9fd8140c3525f24b4c98ac7c9a11e0decee4b47a617de15640"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/fit_PC_attempt1.log",
+      "bytes": 202,
+      "sha256": "07f29cbb668c84c6b52993af06c740bb9a4ef6bc88c713f1618c2c68c83e2ed2"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/initial_inspection.txt",
+      "bytes": 4682,
+      "sha256": "0f431ed87fab0430808fe17365c08783ffaa9a1487b6dbeb759fbc14af03dc34"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/install_slingshot.log",
+      "bytes": 656,
+      "sha256": "a7f3ff4e0133e1c3b6734b1e8845a60944089ccfeeb15c1d11afe81c56cbd4e4"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/prepare_BLA.log",
+      "bytes": 375,
+      "sha256": "0ac9e4b2c7e2f622e13b49b2db4ca68f239161bc8bb531083119dbc1dd732aa1"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/prepare_BLA_attempt1.log",
+      "bytes": 66,
+      "sha256": "83c21e6d167bf7585f65501a855de238dd31e7fab1204e4d18a20d53f6361c1a"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/prepare_PC.log",
+      "bytes": 374,
+      "sha256": "1fbfa76f34356b3dd1b43e34568c03f153014fd5b09c1a0c9d5651ebea53d734"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/prepare_PC_attempt1.log",
+      "bytes": 94,
+      "sha256": "0e4368713d914657294bef2837523434ea28a6ba939e1c664c7357a869e42e49"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/statistics_sessionInfo.txt",
+      "bytes": 1186,
+      "sha256": "059f15a44bdb3ec748a29a178d063180eda0738e5df91790f25ad5668979064f"
+    },
+    {
+      "path": "results/trajectory_20261110/logs/verification.log",
+      "bytes": 909,
+      "sha256": "951f6e54630bab5ac0c8794b3332c31fb48f86b12b52a9035641386f6cf52fcc"
+    },
+    {
+      "path": "results/trajectory_20261110/models/BLA_PC10_slingshot.rds",
+      "bytes": 846839,
+      "sha256": "398479ff97e6c28de03b3948c11cdf289bb26f60436f9d165e9f023029cb9e0d"
+    },
+    {
+      "path": "results/trajectory_20261110/models/BLA_PC30_slingshot.rds",
+      "bytes": 1562121,
+      "sha256": "de4279de1977d0e75e961e277a99f3f98ca85329f21889f4aa3defa7cf52af3f"
+    },
+    {
+      "path": "results/trajectory_20261110/models/BLA_balanced_slingshot.rds",
+      "bytes": 402857,
+      "sha256": "5389b05c0add428e490f1761354552e33b171482cc7c94355578393ca894f85b"
+    },
+    {
+      "path": "results/trajectory_20261110/models/BLA_primary_slingshot.rds",
+      "bytes": 1434510,
+      "sha256": "e4ba99031751b3062b4484e8fca7924871cbbf63b1e2d430734e2af699d49c8b"
+    },
+    {
+      "path": "results/trajectory_20261110/models/BLA_primary_values.rds",
+      "bytes": 252074,
+      "sha256": "7b2ad01bfe5cfa5411dcc352331a24f9f57eade2642fa4bae00a39391ae5f008"
+    },
+    {
+      "path": "results/trajectory_20261110/models/PC_PC10_slingshot.rds",
+      "bytes": 1783601,
+      "sha256": "cadc5c25afbfc98a3f5639efa491c4774e9ce7d1c075caa892229e01bd39e48d"
+    },
+    {
+      "path": "results/trajectory_20261110/models/PC_PC30_slingshot.rds",
+      "bytes": 4046033,
+      "sha256": "f1f48ce6ccaaba9c5331d59a5a28b39f5a84fe817488c32829658efb76089ed3"
+    },
+    {
+      "path": "results/trajectory_20261110/models/PC_balanced_slingshot.rds",
+      "bytes": 780105,
+      "sha256": "420edf82700a584370953b2b1789fcf0280d2b9d578ac959c9fc48fdb5513916"
+    },
+    {
+      "path": "results/trajectory_20261110/models/PC_primary_slingshot.rds",
+      "bytes": 2907342,
+      "sha256": "20eb86094033350a58c2c32fc9c31787a8163aa72905a20d2bb1405ddadb1d89"
+    },
+    {
+      "path": "results/trajectory_20261110/models/PC_primary_values.rds",
+      "bytes": 506543,
+      "sha256": "bbaa6d2e2e5507291ac11c54f45febd893394e7de921e1d42f56d17959f9eb51"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/BLA_PCA_curves.png",
+      "bytes": 205460,
+      "sha256": "612d91a46e7340512203c60f43bfc04037df9456451c6ab5ad2de9d9ef46b16e"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/BLA_RNA_clusters.png",
+      "bytes": 378176,
+      "sha256": "1503be04425b0842764ed0e4921f5b36241ba9adbd37bafdb2ad2488405fa677"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/BLA_RNA_conditions.png",
+      "bytes": 336291,
+      "sha256": "ac82044b69747c48bd7427fe3f49cac4a72cdc5d975c6f13f9c6ce1607eb4863"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/BLA_pseudotime_UMAP.png",
+      "bytes": 514404,
+      "sha256": "1ce00ce0d53c062b06a4c8b30148a90e3071bf298e5389f470557c6b2cd84f7e"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/PC_PCA_curves.png",
+      "bytes": 225433,
+      "sha256": "0985c7a4c2a0500845c8ae53d982d351b26df15caa3136539910aef9b12ee1a1"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/PC_RNA_clusters.png",
+      "bytes": 581611,
+      "sha256": "fe2535ba4e47266810669c46694a5327f96a28971b5f2f274260c13fcff86b07"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/PC_RNA_conditions.png",
+      "bytes": 532581,
+      "sha256": "951a16b34485993af6ba28e7eadbaaeb213bb20923aac3bf8ca693fbdfafcead"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/PC_pseudotime_UMAP.png",
+      "bytes": 701386,
+      "sha256": "cb5e5760dee498a342b78de3d9fb1c9fe4cf8c229e7f8c5413183f0f888bc127"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/animal_mean_pseudotime.png",
+      "bytes": 87149,
+      "sha256": "efda58553502ef22ecac2a444433edd05dd3cd4f807a5953d8b728eb1d64985a"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/animal_membership_fraction.png",
+      "bytes": 84579,
+      "sha256": "330692a1f978652dcd9ba6f2816a672cea216c287adaa44fdf097721c225c219"
+    },
+    {
+      "path": "results/trajectory_20261110/plots/heldout_activity_associations.png",
+      "bytes": 77313,
+      "sha256": "c029592ba10880657610f3ef0f771b30ce0a9b89d7a88f1ae4dd168d2675c840"
+    },
+    {
+      "path": "results/trajectory_20261110/preserved_input_hashes.json",
+      "bytes": 1131,
+      "sha256": "ea676e25d0937f295262acb7c71e9ed35852ca8c6be9944e136ad5dbb459c1ef"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_PCA_loadings.tsv",
+      "bytes": 1798606,
+      "sha256": "5be9945c32d97bba05f5274ceb527a0e83c8a431e2c784a1bb83522babd95b09"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_activity_gene_availability.tsv",
+      "bytes": 178,
+      "sha256": "bd1d6cbf8393feafb2688d5908a04e91875759b512ab2c289d62c8db6f4363df"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_cluster_sample_support.tsv",
+      "bytes": 1534,
+      "sha256": "37462c0e23413c468ea2d544fc322c0f7a724215481276e095a2dde7091dc0ca"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_input_metadata.tsv",
+      "bytes": 886148,
+      "sha256": "87a5f75edec4d5af8f3bf7de20e369df600e1709f98212e593e18e942b02ef94"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_lineages.tsv",
+      "bytes": 278,
+      "sha256": "ad1a85324cd5251340c3204de685be3595b96416a5498572f66ccc64d2a7051e"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_sample_support.tsv",
+      "bytes": 789,
+      "sha256": "4dc82ab187d3529b686c03090f5c873cbaea2b1888e5464951853a80e2444431"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_trajectory_metadata.tsv",
+      "bytes": 989436,
+      "sha256": "382a7742753db807f7b96361273b489c642ea789fe4e02117e0508a9ecf4ed3a"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/BLA_trajectory_stability.tsv",
+      "bytes": 504,
+      "sha256": "4e47184a42b4cbf5d75d7dee5e1b1b3f157d5bfdf17acdb71c0308426684e2c5"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_PCA_loadings.tsv",
+      "bytes": 1796994,
+      "sha256": "26d1e39469895b1dd20877adc6a1315dfb8286a3de30874bb367288f1b1ddafc"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_activity_gene_availability.tsv",
+      "bytes": 168,
+      "sha256": "216f20f99f9b182aa306e7ad115eecc7a80bdf9c11268db333c7d5a87e973049"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_cluster_sample_support.tsv",
+      "bytes": 1335,
+      "sha256": "12080ef64fe7bf5aaee749adda75a730d47d003517f9396d713d16b13beb399d"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_input_metadata.tsv",
+      "bytes": 1910585,
+      "sha256": "77c7e9023b073534ec9eeacd22bd4c9eac5c7adce46fe45d861feed88ecefc1f"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_lineages.tsv",
+      "bytes": 271,
+      "sha256": "49b4ddfaadf27f768f4190ccf297197910e8ad0dd7ef0b55df8eba5af01fd4f8"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_sample_support.tsv",
+      "bytes": 761,
+      "sha256": "35500b2c367a19d64a2097a9fc7b1ac07f7764d9207805024d22801c1e745ed7"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_trajectory_metadata.tsv",
+      "bytes": 2140918,
+      "sha256": "8937dfc6906e3096f9c7e1a64f528d86dd326568612e7ef35a6563d3a2e359dc"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/PC_trajectory_stability.tsv",
+      "bytes": 518,
+      "sha256": "aac77d0d95513a5d62d2cd3327186004d6a9a195b07b7d14ea06325df3c70fef"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/condition_test_eligibility.tsv",
+      "bytes": 678,
+      "sha256": "2b3069364cd917a8049c701e094bda19edc051ce24ba055650f0fcc057777243"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/report_QA.json",
+      "bytes": 457,
+      "sha256": "01f9f19a85ffa20bf54ec0b2f440855eaf23da3fd00c2a7cae9b548062ff582e"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/trajectory_stability_summary.tsv",
+      "bytes": 268,
+      "sha256": "44522214186e91e39e8aaa1100389f95b7aaf6e2951445bd08ba020d43f068bf"
+    },
+    {
+      "path": "results/trajectory_20261110/qc/verification.json",
+      "bytes": 909,
+      "sha256": "951f6e54630bab5ac0c8794b3332c31fb48f86b12b52a9035641386f6cf52fcc"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/DESCRIPTION",
+      "bytes": 1518,
+      "sha256": "b9e27408af972befe6d19edc13277cb099b1aed1b58318ac4e76471ff6d3e086"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/INDEX",
+      "bytes": 437,
+      "sha256": "83b5a2ce0663ffc2149d4a2d1763219c5ff5d9219cf1214b4f464bab2ed399a5"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/Rd.rds",
+      "bytes": 690,
+      "sha256": "7e316cb6669d955011423d1a5b11807cafaf8f52386911d038e4a19931ae71b0"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/features.rds",
+      "bytes": 123,
+      "sha256": "407c4a4c2fe3acf6851ffae1f56777d531f7af7642e4cceb6cf11937d82320bb"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/hsearch.rds",
+      "bytes": 720,
+      "sha256": "55296fba2b0333c911a9775df7241c00c9cb32919eff313f9995bbc7b70d6e57"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/links.rds",
+      "bytes": 456,
+      "sha256": "d2071bbca023e9b6d10a62b6d7b0ed6315836cbed5de157b57a2ea3346f86ca7"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/nsInfo.rds",
+      "bytes": 714,
+      "sha256": "a78cb86e6a056e3d3e3e0acc14a09cb4ddbac8d50f0b7cbd04ebd6ba864e3be9"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/package.rds",
+      "bytes": 1351,
+      "sha256": "a008c5de45082fddd79fc43d5482667bf1ba9b6f2283b745c684cdc4abbadde0"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/Meta/vignette.rds",
+      "bytes": 212,
+      "sha256": "6b6a1f60a8f9c1718e87449b236d6eb128b263f5b4adbb687855b0e9a6e7486f"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/NAMESPACE",
+      "bytes": 1876,
+      "sha256": "d7a745ff63b5be386b03fc66c2f76c1e72853917dcb658add304e4070db8c0d8"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/R/TrajectoryUtils",
+      "bytes": 1058,
+      "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/R/TrajectoryUtils.rdb",
+      "bytes": 240589,
+      "sha256": "63341ebc17081d19f52ed3a37d1e7a72677c770eb7b28d670ab39b140a9c2ee1"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/R/TrajectoryUtils.rdx",
+      "bytes": 1451,
+      "sha256": "7532238a8c89306721cd09ac894dd048199e7ec9275c781968dceb2b25b84530"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/doc/index.html",
+      "bytes": 1390,
+      "sha256": "3133eb2ae1fdc31bc137ad35eecfc2a368c06ba5d168085075bb1b08cb22d667"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/doc/overview.R",
+      "bytes": 2120,
+      "sha256": "d0c0b0402129efd793e929bb7b2e941222f3f5510a96631ef2f81764abd468de"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/doc/overview.Rmd",
+      "bytes": 6249,
+      "sha256": "7b4f6f2f91ad61d93027d120327b8b14bf48dfe289815765d9e087d57a7ad594"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/doc/overview.html",
+      "bytes": 46795,
+      "sha256": "aaf046d40503063e1438d202c5d8a014d990634fe3202315dc6a5c153b697bdd"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/help/AnIndex",
+      "bytes": 1465,
+      "sha256": "c4566ff2f23e41349ba3f06a5c0e46b6f2e2e2dbef45bfe7b2a9594cce40f891"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/help/TrajectoryUtils.rdb",
+      "bytes": 35032,
+      "sha256": "e307b300b2e40c1158c7c73a32de00fbb7829e85fa8843ed954d947a97f4273c"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/help/TrajectoryUtils.rdx",
+      "bytes": 349,
+      "sha256": "2485801f2ffe0de1d461f6ce99187a9f94ce5b95c73634447caf23e79998ae70"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/help/aliases.rds",
+      "bytes": 401,
+      "sha256": "31ccd8e302ac87ca1c8ecbfd5c346eaf2ba46dd8a06d9d5514ae8ec03f2fcebb"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/help/paths.rds",
+      "bytes": 292,
+      "sha256": "e68b2c02b300875b92f6e5dbeeba5fd3ed93ac4aae613b8ffaf6e1cddc04b5f8"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/html/00Index.html",
+      "bytes": 5756,
+      "sha256": "95f297e2ca256d7060a869cd8e6aa81002cfa29e8b103044f2d3a44664b9430a"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/TrajectoryUtils/html/R.css",
+      "bytes": 1844,
+      "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/CITATION",
+      "bytes": 1154,
+      "sha256": "c58e62ca3e193fb6fcda0aee5e17f9b61f8746a22cd9330671fbaadc6bf6b082"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/DESCRIPTION",
+      "bytes": 1852,
+      "sha256": "c42ae884bc45a4012145db96c0b26ac7ee47912a8581887e6dadb44befe60f90"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/INDEX",
+      "bytes": 364,
+      "sha256": "2d1cf8877a6c43fdd00dfac639707964718b3d302004820be249220e535d8a73"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/Meta/Rd.rds",
+      "bytes": 526,
+      "sha256": "57a2e9838ca092318d8e13548c0e19bb2ce5302fd39c5cf09ac51696945a616e"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/Meta/features.rds",
+      "bytes": 122,
+      "sha256": "18918f1a797b82d3d7c6c09e549ddf16366b60c7e57f4659a676faf66b1f65c4"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/Meta/hsearch.rds",
+      "bytes": 562,
+      "sha256": "03b0bbd12adce73495aa0095e65e2f9d031717a988486f81c65c1e2458a4e7ce"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/Meta/links.rds",
+      "bytes": 272,
+      "sha256": "691a6c4e8e42bc0fdae8e1453707d96677ab92cf8d26be15aeff50ac042baf65"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/Meta/nsInfo.rds",
+      "bytes": 388,
+      "sha256": "c497dee8e839ba1d12bab3ff7ae1f376b380eae5cabd366ee928809bf3786826"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/Meta/package.rds",
+      "bytes": 1346,
+      "sha256": "82bdfb1816aa1e8415d602ae54505ba494aa916f431d89139944735abe245ae6"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/NAMESPACE",
+      "bytes": 653,
+      "sha256": "61e20121e4f665bb61816e8cb9f2e1113a4dc5cae3c9708a7316172bef6658ba"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/NEWS.md",
+      "bytes": 8072,
+      "sha256": "d2e749eea7b2f01c469553ffcdca283ba8e179457372aecf53d40c5944cb1e2f"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/R/princurve",
+      "bytes": 1058,
+      "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/R/princurve.rdb",
+      "bytes": 15343,
+      "sha256": "62a2de1d497f133a1e4ecc8beec32d9af0344978177a3ea878de155cdd9a36c2"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/R/princurve.rdx",
+      "bytes": 487,
+      "sha256": "582d8404aa01d1a81ac094fa14e8f20358b867c4ef1fb5bf2bd0c8f1b2725cc2"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/AnIndex",
+      "bytes": 478,
+      "sha256": "d9b774e76e0782951e379d9789843c73259fadfd6d722a7857b71cefbccabc27"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/aliases.rds",
+      "bytes": 230,
+      "sha256": "528d1231632a632c98cc68446b7570e635ffec27dde6f63d654f1bab3323de05"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/figures/README_example-1.png",
+      "bytes": 12794,
+      "sha256": "ed28b770f12ee2e4bbad0f90babfefcd14c1253e0a4bd5c0f19a1cf70c7ea0ce"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/figures/README_princurve-1.png",
+      "bytes": 11800,
+      "sha256": "3704d1f5976be54fb9e5a4343512d4973960c7c96c65103e1f41db5db4cc7ef4"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/paths.rds",
+      "bytes": 263,
+      "sha256": "4c1f102e447c2efdcf9d2b6a528c5c3ca6c146b131f1471a65215e20089a091b"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/princurve.rdb",
+      "bytes": 15261,
+      "sha256": "db648702bdd1076ca5f192f41acfdf116b34ce6d3b088ed013be3e861af807f0"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/help/princurve.rdx",
+      "bytes": 318,
+      "sha256": "7ac695471ab7d27812280b5e84870a65cfd2fc07935c2bcbb8c45f95ae7c3345"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/html/00Index.html",
+      "bytes": 2925,
+      "sha256": "cb58b24d6c3b90548531961e0a533309c9ccff3f73fef90084e182f9de847c1f"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/html/R.css",
+      "bytes": 1844,
+      "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/libs/princurve.so",
+      "bytes": 174409,
+      "sha256": "d56c0f0120ca28677309fa8c6a946a24f06fe80a6df34451ac8658420801582b"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/libs/princurve.so.dSYM/Contents/Info.plist",
+      "bytes": 641,
+      "sha256": "fa9c1edb37e5b54b2b41130fa0b166a303800e5dca6d0e1aad0aa918cf987afd"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/princurve/libs/princurve.so.dSYM/Contents/Resources/DWARF/princurve.so",
+      "bytes": 907544,
+      "sha256": "b181db3c3a9e450c8386417ed68ded45f1ab2610a20b1948f1cf9316db15853e"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/CITATION",
+      "bytes": 772,
+      "sha256": "f3a40621d085f6461059b38c9cb37ae717799064e578d8a96c61f56baa9841c6"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/DESCRIPTION",
+      "bytes": 2489,
+      "sha256": "0321c03e568edfcddfbb7540bbd1b9ef741c9e169d66a19c3fedb5fe76319f00"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/INDEX",
+      "bytes": 1511,
+      "sha256": "9cdd0fb074fd13764af58ba30dd7fdb75ae1dd94d0cbc8ba9840cc2135b54a33"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/Rd.rds",
+      "bytes": 1462,
+      "sha256": "f0c1406cf006bd58642a7367b3c2307471511f71a8dbc50f21f9ac157f94937f"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/data.rds",
+      "bytes": 119,
+      "sha256": "10a6d3fdb72b54b6f223bc841640cfc3e4f61e7b53a2cccbc0403596c1e52be4"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/features.rds",
+      "bytes": 123,
+      "sha256": "407c4a4c2fe3acf6851ffae1f56777d531f7af7642e4cceb6cf11937d82320bb"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/hsearch.rds",
+      "bytes": 1515,
+      "sha256": "f7af639a9acdd8db5f2398eae60e078eb18c2a30755aa35651d02510a25e7cfa"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/links.rds",
+      "bytes": 950,
+      "sha256": "5f769586bb4d2e812c5320bc359c9f65c014dabbf9ec13faa1f0a5a7fa2829b3"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/nsInfo.rds",
+      "bytes": 679,
+      "sha256": "42d3c44ab97d2a04fa076e13e267587dbca53240c12ced440de00601af4758a0"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/package.rds",
+      "bytes": 1920,
+      "sha256": "53201f7afd5bff44cff7317026d5f82a5f70a965196ad0ba982e408400daffcd"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/Meta/vignette.rds",
+      "bytes": 294,
+      "sha256": "fe70762a1f2c1320c7f45aca9d4f34f56303c911fa9bf663827c9b9d5d53db9a"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/NAMESPACE",
+      "bytes": 2011,
+      "sha256": "70782d9b6618d31bd8989e3ec08a72645ccc56a10458b48f3a3a9b637d315252"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/R/slingshot",
+      "bytes": 1058,
+      "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/R/slingshot.rdb",
+      "bytes": 398902,
+      "sha256": "8b9beb0f7eb2b793969265071e844bd8418187642594d6997a146d87ca87eecc"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/R/slingshot.rdx",
+      "bytes": 1938,
+      "sha256": "0e1b61a7b97d72a8c47bdae733922c13b54888a81ec6b2d844b960b5d7224b49"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/REFERENCES.bib",
+      "bytes": 278,
+      "sha256": "963e804f7b4952df25c45ad44585e9db53b338a08c47e18d7c3910b3372fbe69"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/data/slingshotExample.rda",
+      "bytes": 3190,
+      "sha256": "f553110d1dd138196da208ae6a4ef459555c754de3a60c30c1d30e357e13f483"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/conditionsVignette.R",
+      "bytes": 8937,
+      "sha256": "7d4976ca88ef54c738967537e39e72318b6dceb2e740653faf380e4419983ca1"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/conditionsVignette.Rmd",
+      "bytes": 17527,
+      "sha256": "79998ec89c386f3349adcad4125d88b7e1cfa43ac15af5e13aa2105e9afde9e4"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/conditionsVignette.html",
+      "bytes": 526056,
+      "sha256": "1ffc240ad92d42022ac42f84eb02ccefe2ecec93459dc4a2e09a7bf4efb15c3e"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/index.html",
+      "bytes": 1917,
+      "sha256": "dc66b39beaf79f2c9dee6a7d4c4d8caa580dd9486da013bb0ee44cf55e2edb52"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/vignette.R",
+      "bytes": 7977,
+      "sha256": "125a00a94053fecdb4e55660b7bff8d77cce28a4783ca13a052da0ff8c7a0f86"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/vignette.Rmd",
+      "bytes": 27153,
+      "sha256": "31c03addf15f394feb8d7e5ae8a9fd9873c420f50be0892c219ab3236b9c7791"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/doc/vignette.html",
+      "bytes": 941270,
+      "sha256": "3604d0bb15042c57fdc9f7b8e854b485170c704b831080912d05c7ec5fc9c727"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/help/AnIndex",
+      "bytes": 4865,
+      "sha256": "c2e43373fe220ff1e413bdee4d188bcb402554c7088e1c7a5db73092d276fa27"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/help/aliases.rds",
+      "bytes": 853,
+      "sha256": "a734d3123187c34777902fd0ebdce8d2454be624b524ae539591b0f0883a2977"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/help/paths.rds",
+      "bytes": 405,
+      "sha256": "d840d0d871562e0bc65578810a650d594838afd3d4d16867e42254a329b1f112"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/help/slingshot.rdb",
+      "bytes": 100241,
+      "sha256": "db7afd169fdd9eb8334ea2ced8c0c9fe8944f83f4926d71f586a134bf2427de8"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/help/slingshot.rdx",
+      "bytes": 703,
+      "sha256": "9b28e078fcf88fad6ed7aa635efe269c1a0bd664db801bde948f225f07ce1627"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/html/00Index.html",
+      "bytes": 8158,
+      "sha256": "47b5f226138398e7943efb23104d701808ac24e35c9baa88bf7dd26105a37820"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/html/R.css",
+      "bytes": 1844,
+      "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+    },
+    {
+      "path": "results/trajectory_20261110/software/R_library/slingshot/slingshot_sticker.png",
+      "bytes": 484823,
+      "sha256": "a9f1d16ef1bd13fa920c51246b75adba59f901ad4cf20c781fee60e8ddc68f87"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/BLA_animal_trajectory_summaries.tsv",
+      "bytes": 5173,
+      "sha256": "91abf941b0daa880e97e2dcd6fff2ad4632337dcb48143bd67e19314d0a1e6fb"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/BLA_cell_pseudotimes.tsv",
+      "bytes": 1386841,
+      "sha256": "dd777a9caf433ee97491f1d05033df76372b66ddf20dc061107d511b287c7782"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/PC_animal_trajectory_summaries.tsv",
+      "bytes": 5068,
+      "sha256": "be62be47d89d34eb00fa7863282ea72c44ac583f2bff3bcd1dbb5c2ee646169e"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/PC_cell_pseudotimes.tsv",
+      "bytes": 2924708,
+      "sha256": "15677914b49f32c4d2ebc9d76663a8df5cf5b2ca5c0f8510b09eb9f5ed23bfc9"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/condition_association_tests.tsv",
+      "bytes": 19380,
+      "sha256": "d3c596e673659ebf0c3800b49a91a94e9a47cb34843a9d60199de0cb5f3a7f6d"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/condition_test_summary.tsv",
+      "bytes": 183,
+      "sha256": "798076ab0a890db5dc51c48509d8d18d623e189e783d206837ac6cab31cae9be"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/heldout_activity_association_tests.tsv",
+      "bytes": 6812,
+      "sha256": "41ba55204c1c5c5e8ac4d49a0e1cecb3a2e3a6c650223be4dd62327046d4e18f"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/heldout_activity_correlations_by_animal.tsv",
+      "bytes": 57774,
+      "sha256": "e8f12426a9299b147a7d268c8ac37e4140dfd15d9690707bf3f473faed4abc74"
+    },
+    {
+      "path": "results/trajectory_20261110/tables/within_phase_exact_tests.tsv",
+      "bytes": 2232,
+      "sha256": "bbef2e720e7c239e51c209137c402de73ccca7d93a0c1a2f3f7b18559f7fdaf2"
+    },
+    {
+      "path": "reports/pdf/SOC_exploratory_trajectory_analysis_20261110.pdf",
+      "bytes": 1915557,
+      "sha256": "ab4518c5313424d74af3be7c2d5a06f6c792d06bfc658226d36d48728266f6fb"
+    },
+    {
+      "path": "scripts/prepare_trajectory_inputs.R",
+      "bytes": 3843,
+      "sha256": "a84daf6c5eba479a71d41a471f93ceb6422bd497e5591f337af978c55fa437bb"
+    },
+    {
+      "path": "scripts/fit_trajectory.R",
+      "bytes": 7784,
+      "sha256": "625854d6878d9aa5f27d9ea2cca0a03e0252ef079aa7860070bf4237864f0753"
+    },
+    {
+      "path": "scripts/test_trajectory_associations.R",
+      "bytes": 10579,
+      "sha256": "c7deb286a6aa5f4700ca0e4f18dbfde9092aceb1de8a0214a2033517c4f10a16"
+    },
+    {
+      "path": "scripts/verify_trajectory_results.py",
+      "bytes": 6646,
+      "sha256": "3af014b33ec5e34f976dc528d34d986b63551abc2231eecc6a027ae1c96678a2"
+    },
+    {
+      "path": "scripts/build_trajectory_report.py",
+      "bytes": 15542,
+      "sha256": "6bd2a0b47909d6052f1cb452d0c5aeb8f00dc05cb9ce859acc6af47c07bb9595"
+    }
+  ]
+}

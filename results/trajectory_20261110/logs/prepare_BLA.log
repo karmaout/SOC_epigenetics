@@ -1,0 +1,5 @@
+Warning: Number of dimensions changing from 50 to 30
+Warning: The default method for RunUMAP has changed from calling Python UMAP via reticulate to the R-native UWOT using the cosine metric
+To use Python UMAP via reticulate, set umap.method to 'umap-learn' and metric to 'correlation'
+This message will be shown once per session
+BLA 4311 cells; 2925 PCA features; 7 clusters

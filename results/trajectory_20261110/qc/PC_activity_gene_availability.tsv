@@ -1,0 +1,11 @@
+region	gene	available_as_RNA_symbol
+PC	Fos	TRUE
+PC	Fosb	TRUE
+PC	Jun	TRUE
+PC	Junb	FALSE
+PC	Egr1	TRUE
+PC	Egr2	TRUE
+PC	Arc	TRUE
+PC	Nr4a1	TRUE
+PC	Npas4	TRUE
+PC	Dusp1	FALSE

@@ -1,0 +1,4 @@
+region	lineage	lineage_key	cluster_path	n_cells_nonmissing	n_cells_weight_ge_05	total_weight
+BLA	Lineage1	0__3	0 > 5 > 1 > 2 > 3	3698	3427	3349.45780316688
+BLA	Lineage2	0__4	0 > 5 > 1 > 2 > 4	3598	3198	3130.78807039005
+BLA	Lineage3	0__6	0 > 5 > 1 > 6	2609	2549	2535.75112583449

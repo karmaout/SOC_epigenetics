@@ -1,0 +1,67 @@
+{
+  "design": "Exploratory RNA cell-state trajectories, separately in BLA and pPC; no lineage-tracing or elapsed-time interpretation",
+  "seed": 20261110,
+  "assay": "Recomputed PCA on saved SCT residual features, excluding the prespecified activity panel, related activity genes, mitochondrial and ribosomal genes",
+  "primary_PCs": 20,
+  "clustering": "Louvain, resolution 0.3, k=20, no condition or Fos labels",
+  "method": "Slingshot, default label-blind root selection, omega=TRUE, approx_points=150",
+  "condition_tests": {
+    "unit": "animal/library, 12 per region, 3 per condition",
+    "endpoints": [
+      "weighted mean pseudotime per lineage",
+      "fractional lineage membership per animal"
+    ],
+    "terms": [
+      "retrieval minus acquisition",
+      "paired minus unpaired averaged across phases",
+      "phase by pairing interaction"
+    ],
+    "test": "Studentized Freedman-Lane residual permutation, 9999 permutations, full 2x2 animal-level model",
+    "FDR": "BH across all tested primary condition terms, endpoints, lineages and both regions; alpha 0.05",
+    "pseudotime_support": "At least 20 cells with lineage weight >=0.5 in every animal; otherwise do not test the progression endpoint",
+    "secondary_within_phase": "Exact two-sided 3-versus-3 animal label permutations, separately for PR/UR and PA/UA; report separately"
+  },
+  "activity_validation": {
+    "held_out_genes": [
+      "Fos",
+      "Fosb",
+      "Jun",
+      "Junb",
+      "Egr1",
+      "Egr2",
+      "Arc",
+      "Nr4a1",
+      "Npas4",
+      "Dusp1"
+    ],
+    "panel": "Mean log1p RNA counts per 10,000 across these 10 genes",
+    "test": "Per-animal rank correlation adjusted for RNA depth and mitochondrial percentage; two-sided sign test across animals; at least 8 informative animals, with at least 20 high-weight cells and at least 5 expressing cells per gene per animal",
+    "FDR": "BH across the panel and individual held-out genes across all lineages and both regions; separate validation family",
+    "availability_audit": {
+      "available_in_both_regions": [
+        "Fos",
+        "Fosb",
+        "Jun",
+        "Egr1",
+        "Egr2",
+        "Arc",
+        "Nr4a1",
+        "Npas4"
+      ],
+      "unavailable_as_RNA_symbol_rows": [
+        "Junb",
+        "Dusp1"
+      ],
+      "panel_used": "Mean over the eight available genes, fixed before trajectory fitting or significance testing; missing symbols do not imply absent expression"
+    }
+  },
+  "sensitivity": [
+    "10 PCs and 30 PCs with primary cluster labels and roots",
+    "Equal-animal curve fitting with at most 150 cells per animal, capped to the smallest library",
+    "Animal-level condition models adjusted for mean RNA depth and mitochondrial percentage",
+    "Leave-one-animal-out condition-effect signs"
+  ],
+  "trajectory_stability": "Same root/terminal cluster and abs(Spearman rho)>=0.7 on >=100 shared cells for each of the three curve sensitivities",
+  "scope": "RNA trajectory inference; paired ATAC measurements are not used to infer chronological direction",
+  "sensitivity_balanced_minimum_cluster_cells": 5
+}

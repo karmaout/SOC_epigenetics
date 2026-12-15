@@ -1,0 +1,2 @@
+Error: all(genes %in% rownames(raw)) is not TRUE
+Execution halted

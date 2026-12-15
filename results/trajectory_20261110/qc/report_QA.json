@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "pages": 5,
+  "rendered_pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checks": [
+    "readable tables and labels",
+    "correct regional panel identity",
+    "no clipped or overlapping text",
+    "six exploratory activity hits clearly qualified",
+    "source data preserved"
+  ],
+  "pdf": "reports/pdf/SOC_exploratory_trajectory_analysis_20261110.pdf",
+  "render_directory": "tmp/pdfs/trajectory_20261110"
+}

@@ -1,0 +1,6 @@
+Error in gzfile(file, "rb") : cannot open the connection
+Calls: readRDS -> gzfile
+In addition: Warning message:
+In gzfile(file, "rb") :
+  cannot open compressed file 'results/trajectory_20261110/models/PC_primary_values.rds', probable reason 'No such file or directory'
+Execution halted

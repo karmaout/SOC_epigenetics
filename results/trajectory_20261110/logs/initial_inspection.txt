@@ -1,0 +1,160 @@
+
+REGION BLA 
+ASSAYS RNA ATAC SCT 
+REDUCTIONS pca umap.rna lsi umap.atac wnn.umap 
+METADATA
+ orig.ident, nCount_RNA, nFeature_RNA, percent.mt, nCount_ATAC, nFeature_ATAC, behavior_group, library_id, nCount_SCT, nFeature_SCT, SCT.weight, ATAC.weight, wsnn_res.0.05, seurat_clusters, initial_annotation, refined_annotation, cell_type, IEG1, fragment_counts, FRiP, VGLUT1_flag 
+
+IDENTITY TABLE
+
+ U_A  P_A  U_R  P_R 
+ 539  852  429 2491 
+
+ seurat_clusters 
+
+   0 
+4311 
+
+ orig.ident 
+
+SeuratProject 
+         4311 
+
+ library_id 
+
+02BLA 29BLA 79BLA 81BLA 82BLA 85BLA 89BLA 90BLA 91BLA 93BLA 94BLA 95BLA 
+  173   502   171   179   944   172   284    94  1374   156    83   179 
+
+ behavior_group 
+
+ U_A  P_A  U_R  P_R 
+ 539  852  429 2491 
+
+ cell_type 
+
+Excitatory 
+      4311 
+
+GROUP SUPPORT
+       
+         U_A  P_A  U_R  P_R
+  02BLA    0    0    0  173
+  29BLA    0  502    0    0
+  79BLA    0  171    0    0
+  81BLA    0  179    0    0
+  82BLA    0    0    0  944
+  85BLA  172    0    0    0
+  89BLA  284    0    0    0
+  90BLA    0    0   94    0
+  91BLA    0    0    0 1374
+  93BLA    0    0  156    0
+  94BLA   83    0    0    0
+  95BLA    0    0  179    0
+
+REDUCED DIMENSIONS
+pca 4311 50 assay SCT 
+umap.rna 4311 2 assay SCT 
+lsi 4311 50 assay ATAC 
+umap.atac 4311 2 assay ATAC 
+wnn.umap 4311 2 assay ATAC 
+
+VARIABLE FEATURES
+RNA 0 
+ATAC 106444 
+SCT 3000 
+
+HEAD METADATA
+                    library_id behavior_group    orig.ident seurat_clusters
+AAACAGCCACCAACCG-6       85BLA            U_A SeuratProject               0
+AAACAGCCACGTAATT-3       79BLA            P_A SeuratProject               0
+AAACAGCCAGTTTGTG-9       91BLA            P_R SeuratProject               0
+AAACAGCCATACTCCT-9       91BLA            P_R SeuratProject               0
+AAACAGCCATGTCAAT-12      95BLA            U_R SeuratProject               0
+AAACATGCAACAGCCT-9       91BLA            P_R SeuratProject               0
+                    nCount_RNA nFeature_RNA percent.mt        IEG1
+AAACAGCCACCAACCG-6        7555         3005 0.46326936 -0.01386294
+AAACAGCCACGTAATT-3        7840         3355 0.66326531 -0.02079442
+AAACAGCCAGTTTGTG-9        1975         1282 0.10126582  0.00000000
+AAACAGCCATACTCCT-9        6060         2869 0.04950495  0.00000000
+AAACAGCCATGTCAAT-12      12102         4339 2.42108742  0.00000000
+AAACATGCAACAGCCT-9        2735         1747 0.25594150  0.00000000
+
+REGION PC 
+ASSAYS RNA ATAC SCT 
+REDUCTIONS pca umap.rna lsi umap.atac wnn.umap 
+METADATA
+ orig.ident, nCount_RNA, nFeature_RNA, percent.mt, nCount_ATAC, nFeature_ATAC, behavior_group, library_id, nCount_SCT, nFeature_SCT, SCT.weight, ATAC.weight, wsnn_res.0.1, seurat_clusters, initial_annotation, cfos_status, IEG1, refined_annotation, cell_type, fragment_counts, FRiP, VGLUT1_flag 
+
+IDENTITY TABLE
+
+   0 
+9241 
+
+ seurat_clusters 
+
+   0 
+9241 
+
+ orig.ident 
+
+SeuratProject 
+         9241 
+
+ library_id 
+
+ PE1  PE2  PE3  PR1  PR2  PR3  UE1  UE2  UE3  UR1  UR2  UR3 
+1053 1091  344  842  698  813  831  216 1045  843  340 1125 
+
+ behavior_group 
+
+ U_A  P_A  U_R  P_R 
+2092 2488 2308 2353 
+
+ cell_type 
+
+Excitatory 
+      9241 
+
+GROUP SUPPORT
+     
+       U_A  P_A  U_R  P_R
+  PE1    0 1053    0    0
+  PE2    0 1091    0    0
+  PE3    0  344    0    0
+  PR1    0    0    0  842
+  PR2    0    0    0  698
+  PR3    0    0    0  813
+  UE1  831    0    0    0
+  UE2  216    0    0    0
+  UE3 1045    0    0    0
+  UR1    0    0  843    0
+  UR2    0    0  340    0
+  UR3    0    0 1125    0
+
+REDUCED DIMENSIONS
+pca 9241 50 assay SCT 
+umap.rna 9241 2 assay SCT 
+lsi 9241 50 assay ATAC 
+umap.atac 9241 2 assay ATAC 
+wnn.umap 9241 2 assay ATAC 
+
+VARIABLE FEATURES
+RNA 0 
+ATAC 109395 
+SCT 3000 
+
+HEAD METADATA
+                    library_id behavior_group    orig.ident seurat_clusters
+AAACAGCCAAGGTACG-7         UE1            U_A SeuratProject               0
+AAACAGCCAATTAACC-10        UR3            U_R SeuratProject               0
+AAACAGCCACAAAGAC-10        UR3            U_R SeuratProject               0
+AAACAGCCACATAACT-3         PE2            P_A SeuratProject               0
+AAACAGCCAGCTTACA-7         UE1            U_A SeuratProject               0
+AAACAGCCAGGTATTT-4         PE1            P_A SeuratProject               0
+                    nCount_RNA nFeature_RNA percent.mt         IEG1
+AAACAGCCAAGGTACG-7        6638         3209  1.9433564 -0.020794415
+AAACAGCCAATTAACC-10       6589         3321  0.4097739 -0.006931472
+AAACAGCCACAAAGAC-10       5722         3046  2.2544565 -0.013862944
+AAACAGCCACATAACT-3       15172         5367  2.7221197 -0.006931472
+AAACAGCCAGCTTACA-7        8672         3577  0.3228782  0.672352765
+AAACAGCCAGGTATTT-4        8098         3556  2.0251914 -0.013862944

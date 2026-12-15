@@ -1,0 +1,30 @@
+{
+  "data/rds/BLA_VGLUT1.rds": {
+    "bytes": 545498549,
+    "sha256": "c4886741f609ef5267dbb49e11c8290dc78f3fb4d9f0b055f2e134067cb068f6"
+  },
+  "data/rds/PC_VGLUT1.rds": {
+    "bytes": 788475400,
+    "sha256": "bcd88a704526dd744caaed520034e79454d35a35fc21f0558eebed8fb466d08f"
+  },
+  "reports/pdf/SOC_reviewer_analysis_results_20261108.pdf": {
+    "bytes": 524951,
+    "sha256": "7cfa9f599cc6fa491d9d8e72d2a89c4ea6bada6fafec65e9d1753e7c2b77a572"
+  },
+  "reports/pdf/SOC_all_peaks_motif_enrichment_20261108.pdf": {
+    "bytes": 203412,
+    "sha256": "41e11c3d8c9dffde7f1375415e4b895310c15a5c6c6150c802cc016af8ff7d07"
+  },
+  "reports/pdf/SOC_manuscript_reviewer_revision_plan.pdf": {
+    "bytes": 17399,
+    "sha256": "35bf85a05c5cd67e319825f3e02f81648e54def9f24938eaeed074559832daa6"
+  },
+  "results/reviewer_revision_20261108/artifact_manifest.tsv": {
+    "bytes": 590788,
+    "sha256": "cca2438988f89110e81a480380ed1316676eeb9f2aca67bd3264774f886b67b1"
+  },
+  "results/all_peaks_motifs_20261108/artifact_manifest.json": {
+    "bytes": 344644,
+    "sha256": "aff21713fd5c51ddea0351c4adbc87fe100c7703487b35afd2941d6066b8571e"
+  }
+}

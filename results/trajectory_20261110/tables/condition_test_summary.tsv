@@ -1,0 +1,5 @@
+region	model	n_tests	n_nominal	n_FDR	best_q	n_pass_sensitivities
+BLA	primary	18	0	0	0.9695	0
+BLA	QC_adjusted	18	0	0	0.9861	0
+PC	primary	18	0	0	0.9695	0
+PC	QC_adjusted	18	0	0	0.9861	0

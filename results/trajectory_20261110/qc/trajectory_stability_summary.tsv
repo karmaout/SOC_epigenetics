@@ -1,0 +1,7 @@
+region	lineage	n_sensitivities	n_pass	stable	minimum_abs_rho
+BLA	Lineage1	3	3	TRUE	0.705963299837459
+BLA	Lineage2	3	1	FALSE	
+BLA	Lineage3	3	3	TRUE	0.992295391615461
+PC	Lineage1	3	0	FALSE	
+PC	Lineage2	3	0	FALSE	0.450695612015576
+PC	Lineage3	3	1	FALSE	0.191374269789743

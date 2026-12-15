@@ -1,0 +1,92 @@
+   region       model n_tests n_nominal n_FDR best_q n_pass_sensitivities
+   <char>      <char>   <int>     <int> <int>  <num>                <int>
+1:    BLA     primary      18         0     0 0.9695                    0
+2:    BLA QC_adjusted      18         0     0 0.9861                    0
+3:     PC     primary      18         0     0 0.9695                    0
+4:     PC QC_adjusted      18         0     0 0.9861                    0
+   region  lineage n_sensitivities n_pass stable minimum_abs_rho
+   <char>   <char>           <int>  <int> <lgcl>           <num>
+1:    BLA Lineage1               3      3   TRUE       0.7059633
+2:    BLA Lineage2               3      1  FALSE              NA
+3:    BLA Lineage3               3      3   TRUE       0.9922954
+4:     PC Lineage1               3      0  FALSE              NA
+5:     PC Lineage2               3      0  FALSE       0.4506956
+6:     PC Lineage3               3      1  FALSE       0.1913743
+    region  lineage      gene n_informative_animals median_partial_rho
+    <char>   <char>    <char>                 <int>              <num>
+ 1:     PC Lineage1       Jun                    12       -0.167584831
+ 2:     PC Lineage2       Jun                    12       -0.147242118
+ 3:     PC Lineage2      Egr1                    12       -0.129801486
+ 4:     PC Lineage2 IEG_panel                    12       -0.196156220
+ 5:     PC Lineage3       Jun                    12       -0.087468563
+ 6:     PC Lineage3 IEG_panel                    12       -0.068744829
+ 7:    BLA Lineage2     Nr4a1                    12       -0.076410933
+ 8:    BLA Lineage3      Egr1                    12        0.090262144
+ 9:     PC Lineage3     Nr4a1                    12        0.050011374
+10:     PC Lineage2      Fosb                    10       -0.050088374
+11:     PC Lineage2      Egr2                    10       -0.065546737
+12:     PC Lineage3      Egr2                    10       -0.041959599
+13:    BLA Lineage2 IEG_panel                    12       -0.072175730
+14:    BLA Lineage3       Jun                    12       -0.033809622
+15:     PC Lineage1     Nr4a1                    12        0.071226828
+16:     PC Lineage3      Egr1                    12       -0.055677379
+17:     PC Lineage1       Fos                    11        0.078094137
+18:     PC Lineage1       Arc                    11        0.069883632
+19:     PC Lineage1     Npas4                     8        0.042428882
+20:    BLA Lineage1 IEG_panel                    12       -0.061605159
+21:    BLA Lineage2      Egr1                    12       -0.044474999
+22:     PC Lineage1 IEG_panel                    12       -0.090299873
+23:     PC Lineage3      Fosb                    10       -0.044843377
+24:     PC Lineage3       Arc                     9        0.040789321
+25:    BLA Lineage1       Jun                    12       -0.027845362
+26:    BLA Lineage1      Egr1                    12       -0.013273558
+27:    BLA Lineage1     Nr4a1                    12       -0.032201835
+28:    BLA Lineage3 IEG_panel                    12        0.017669893
+29:     PC Lineage1      Egr1                    12       -0.036729536
+30:     PC Lineage2     Nr4a1                    12       -0.028331769
+31:     PC Lineage3       Fos                    10        0.013016510
+32:    BLA Lineage2       Jun                    12        0.009644311
+33:    BLA Lineage3     Nr4a1                    12        0.002614157
+34:     PC Lineage1      Fosb                    11       -0.014341528
+35:     PC Lineage1      Egr2                    11        0.004119239
+    region  lineage      gene n_informative_animals median_partial_rho
+    <char>   <char>    <char>                 <int>              <num>
+          p_sign        q_BH stable
+           <num>       <num> <lgcl>
+ 1: 0.0004882813 0.003417969  FALSE
+ 2: 0.0004882813 0.003417969  FALSE
+ 3: 0.0004882813 0.003417969  FALSE
+ 4: 0.0004882813 0.003417969  FALSE
+ 5: 0.0004882813 0.003417969  FALSE
+ 6: 0.0063476563 0.037027995  FALSE
+ 7: 0.0385742188 0.150010851  FALSE
+ 8: 0.0385742188 0.150010851   TRUE
+ 9: 0.0385742188 0.150010851  FALSE
+10: 0.1093750000 0.319010417  FALSE
+11: 0.1093750000 0.319010417  FALSE
+12: 0.1093750000 0.319010417  FALSE
+13: 0.1459960938 0.319366455  FALSE
+14: 0.1459960938 0.319366455   TRUE
+15: 0.1459960938 0.319366455  FALSE
+16: 0.1459960938 0.319366455  FALSE
+17: 0.2265625000 0.440538194  FALSE
+18: 0.2265625000 0.440538194  FALSE
+19: 0.2890625000 0.532483553  FALSE
+20: 0.3876953125 0.589971128   TRUE
+21: 0.3876953125 0.589971128  FALSE
+22: 0.3876953125 0.589971128  FALSE
+23: 0.3437500000 0.589971128  FALSE
+24: 0.5078125000 0.740559896  FALSE
+25: 0.7744140625 0.874338458   TRUE
+26: 0.7744140625 0.874338458   TRUE
+27: 0.7744140625 0.874338458   TRUE
+28: 0.7744140625 0.874338458   TRUE
+29: 0.7744140625 0.874338458  FALSE
+30: 0.7744140625 0.874338458  FALSE
+31: 0.7539062500 0.874338458  FALSE
+32: 1.0000000000 1.000000000  FALSE
+33: 1.0000000000 1.000000000   TRUE
+34: 1.0000000000 1.000000000  FALSE
+35: 1.0000000000 1.000000000  FALSE
+          p_sign        q_BH stable
+           <num>       <num> <lgcl>
