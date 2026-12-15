@@ -1,0 +1,24 @@
+{
+  "verified_utc": "2026-11-09T02:48:52.892717+00:00",
+  "original_files_verified": 5685,
+  "original_bytes_preserved": 2872155184,
+  "result_bundle_files_verified": 5579,
+  "all_original_content_preserved": true,
+  "moves": 20,
+  "links": 24,
+  "exclusions": [
+    ".git internals",
+    ".DS_Store operating-system metadata"
+  ],
+  "analysis_recomputed": false,
+  "saved_manifest_entries_verified": {
+    "reviewer": 3150,
+    "all_peaks": 2337
+  },
+  "RDS_MD5_unchanged": true,
+  "compatibility_and_result_links_verified": 24,
+  "index_links_verified": 124,
+  "saved_manifest_paths_resolve_without_migration": true,
+  "hpc_index_links_verified": 15,
+  "previously_tracked_workbooks_remain_git_eligible": true
+}

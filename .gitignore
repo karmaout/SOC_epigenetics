@@ -1,2 +1,30 @@
 *.rds
 *.xlsx
+.DS_Store
+__pycache__/
+*.py[cod]
+tmp/
+# Final workbooks indexed in reports.
+!reports/spreadsheets/VGLUT1_DAR_all_results.xlsx
+!reports/spreadsheets/VGLUT1_significant_DARs_BLA_PC.xlsx
+!reports/spreadsheets/VGLUT1_DEG_statistics.xlsx
+!results/VGLUT1_DEG/VGLUT1_DEG_statistics.xlsx
+!reports/tables/HOMER_motif_tables_20261117/HOMER_motif_tables.xlsx
+
+# Manuscript, peer review, and copies of the submitted tables.
+/manuscript/
+/scripts/build_revision_plan.py
+/reports/pdf/SOC_manuscript_reviewer_revision_plan.pdf
+/reports/**/Manuscript_*_GO_genomic.*
+/archive/organization_20261108/temporary_files/
+/archive/organization_20261108/unassigned_figures/
+
+# Local installations, transfer archives, and interrupted runs.
+/results/trajectory_20261110/software/
+/results/reviewer_revision_20261108/inputs/homer_v5.1_recovered_source.tar.gz
+/results/reviewer_revision_20261108/motifs/*.tar.gz
+/results/reviewer_revision_20261108/motifs/aborted_100k_partial_outputs/
+/results/all_peaks_motifs_20261108/logs/hpc_*
+/results/all_peaks_motifs_20261108/homer/*/*.redun.tmp
+/results/all_peaks_motifs_20261108/homer/*/seq.tsv
+/results/all_peaks_motifs_20261108/homer/*/group.ug.txt

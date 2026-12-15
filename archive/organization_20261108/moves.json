@@ -1,0 +1,82 @@
+[
+  [
+    "README.md",
+    "archive/organization_20261108/README.before.md"
+  ],
+  [
+    ".gitignore",
+    "archive/organization_20261108/.gitignore.before"
+  ],
+  [
+    "BLA_VGLUT1.rds",
+    "data/rds/BLA_VGLUT1.rds"
+  ],
+  [
+    "PC_VGLUT1.rds",
+    "data/rds/PC_VGLUT1.rds"
+  ],
+  [
+    "library_read_counts.tsv",
+    "data/metadata/library_read_counts.tsv"
+  ],
+  [
+    "BMC 09172026 with figures.docx",
+    "manuscript/source/BMC 09172026 with figures.docx"
+  ],
+  [
+    "Comments Sepahvand et al._2.pdf",
+    "manuscript/reviews/Comments Sepahvand et al._2.pdf"
+  ],
+  [
+    "Footprinting Volcano Plot.R",
+    "scripts/legacy/Footprinting Volcano Plot.R"
+  ],
+  [
+    "SOC_BLA_PC_VGLUT1_Correlation.R",
+    "scripts/legacy/SOC_BLA_PC_VGLUT1_Correlation.R"
+  ],
+  [
+    "SOC_Motif_hits.R",
+    "scripts/legacy/SOC_Motif_hits.R"
+  ],
+  [
+    "SOC_Peak_Annotation.R",
+    "scripts/legacy/SOC_Peak_Annotation.R"
+  ],
+  [
+    "SOC_VGLUT1_ATAC.R",
+    "scripts/legacy/SOC_VGLUT1_ATAC.R"
+  ],
+  [
+    "Footprinting Analysis",
+    "scripts/footprinting"
+  ],
+  [
+    "output",
+    "reports"
+  ],
+  [
+    "outputs/vglut1_dar_excel",
+    "reports/spreadsheets"
+  ],
+  [
+    "outputs",
+    "archive/organization_20261108/old_outputs_metadata"
+  ],
+  [
+    "tmp/pdfs/build_revision_plan.py",
+    "scripts/build_revision_plan.py"
+  ],
+  [
+    "tmp",
+    "archive/organization_20261108/temporary_files"
+  ],
+  [
+    "scripts/__pycache__",
+    "archive/organization_20261108/python_cache"
+  ],
+  [
+    "Rplots.pdf",
+    "archive/organization_20261108/unassigned_figures/Rplots.pdf"
+  ]
+]
