@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "core_PDF_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "normalization_figures_visually_checked": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "checks": [
+    "correct comparison and region labels",
+    "legible axes and notes",
+    "zero versus non-estimable distinguished",
+    "no clipping or overlap",
+    "merged PDF matches individual pages",
+    "all index links resolve",
+    "copied originals unchanged",
+    "combined PDF pages 3-8 retain their original page content",
+    "captions distinguish distinct nuclei from shared animal origin",
+    "Rendered page 2 matches the new standalone F02; the other seven pages match the previous combined PDF at 100 dpi",
+    "F02 has two region columns and two peak-set rows with both Fos groups in each panel",
+    "The by-direction companion PDF and PNG are byte-identical to the previous direction-specific F02",
+    "Each panel has upregulated, downregulated and non-DEG positions in Fos+ followed by the same classes in Fos-. The shorter class labels are legible in the rendered PDF.",
+    "Twenty arithmetic mean bars and sixty animal observations match raw ATAC peak counts and RNA classes. Four positions for downregulated BLA genes are labeled 0 genes.",
+    "Twelve within-Fos P values, six regional P values and six interactions and their BH adjustments match independently recomputed animal-level tests.",
+    "Two builds gave identical files for all three F02 PDF/PNG pairs and all six F02 data and test tables.",
+    "The pooled four-column companion PDF and PNG match the previous main F02 byte for byte."
+  ],
+  "core_PDF_sha256": "f994ba889b3926e7fa964eecf8f9bee95183d6bbd1bd5b2bee0f2d34f4684aee",
+  "unconnected_figures_visually_checked": [
+    "F01",
+    "F02"
+  ]
+}

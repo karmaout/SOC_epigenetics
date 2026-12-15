@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "results/reviewer_revision_20261108/tables/BLA_FosPositive_PR_vs_UR_all_cells_ATAC.tsv",
+      "bytes": 720755,
+      "sha256": "b1f9a8e33e5052f9ef1d9995338ac4f87b54f39fbb77b4e06e0d84bf73b2a0c4"
+    },
+    {
+      "path": "results/reviewer_revision_20261108/tables/BLA_FosNegative_PR_vs_UR_all_cells_ATAC.tsv",
+      "bytes": 20626928,
+      "sha256": "f98f26a207e25d7909ee8211a70eafe7027bedfebbefda589671b96ac20e8533"
+    },
+    {
+      "path": "results/reviewer_revision_20261108/tables/BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC.tsv",
+      "bytes": 18828225,
+      "sha256": "a3bad23f402bac22dbf939b4810b1326ded7fba4e084ee6261cae00a56848af7"
+    },
+    {
+      "path": "results/reviewer_revision_20261108/tables/PC_FosPositive_PR_vs_UR_all_cells_ATAC.tsv",
+      "bytes": 1493663,
+      "sha256": "401a533458c65525e5103ee0b17aaae138ba838e709ec9fd003ca025975bba12"
+    },
+    {
+      "path": "results/reviewer_revision_20261108/tables/PC_FosNegative_PR_vs_UR_all_cells_ATAC.tsv",
+      "bytes": 22035755,
+      "sha256": "96092417adb2cc823e002a0bbff8db5e8c6d327f878b551fade3b71dfb11a51e"
+    },
+    {
+      "path": "results/reviewer_revision_20261108/tables/PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC.tsv",
+      "bytes": 20633354,
+      "sha256": "dfc7e10df46b8471619eb67ee26b41c2f39cefe28bbad1dafacf0c37e6790653"
+    }
+  ],
+  "verified_against_original_analysis_manifest": true,
+  "previous_collection_files_verified": 40
+}

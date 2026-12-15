@@ -1,0 +1,9 @@
+region	scope	RNA_class	RNA_genes	mapped_genes	mapped_nonDEG	PR_minus_UR_FosPos_log2	PR_minus_UR_FosNeg_log2	Fos_by_condition_difference_log2
+"BLA"	"promoter"	"Upregulated"	27	25	8704	-0.0939731204849091	0.0530918140324316	-0.147064934517341
+"BLA"	"promoter"	"Downregulated"	629	524	8704	-0.0868844487890568	-0.00417171768663505	-0.0827127311024218
+"BLA"	"all_linked_peaks"	"Upregulated"	27	25	9538	-0.250675283647672	0.0881395459876909	-0.338814829635363
+"BLA"	"all_linked_peaks"	"Downregulated"	629	544	9538	0.00386524000701671	0.00245859804163762	0.00140664196537893
+"pPC"	"promoter"	"Upregulated"	0	0	10473	NA	NA	NA
+"pPC"	"promoter"	"Downregulated"	0	0	10473	NA	NA	NA
+"pPC"	"all_linked_peaks"	"Upregulated"	0	0	11701	NA	NA	NA
+"pPC"	"all_linked_peaks"	"Downregulated"	0	0	11701	NA	NA	NA

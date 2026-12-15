@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "comparison_count": 6,
+  "tested_peak_comparison_rows": 416019,
+  "figures": 8,
+  "PDFs": 8,
+  "PNGs": 8,
+  "source_tables_sha256_verified": 6,
+  "BH_FDR_recomputed_and_matched": true,
+  "primary_summary_counts_matched": true,
+  "significant_peaks": 1,
+  "significant_peak_comparisons": [
+    "PC_PR_FosPositive_vs_FosNegative"
+  ],
+  "all_eight_rendered_PDFs_visually_checked": true,
+  "labels_and_single_legends_checked": true,
+  "shared_axes_per_view": true,
+  "no_peaks_downsampled": true,
+  "models_rerun": false,
+  "previous_figures_unchanged": true,
+  "source_RDS_files_not_loaded": true
+}

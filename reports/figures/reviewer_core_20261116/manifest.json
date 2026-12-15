@@ -1,0 +1,611 @@
+{
+  "source_base": "project root",
+  "destination_base": "reports/figures/reviewer_core_20261116",
+  "copied_files": [
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosPositive_PR_vs_UR_accessibility.pdf",
+      "destination": "02_PR_vs_UR_within_Fos/F04_FosPositive_PR_vs_UR_accessibility.pdf",
+      "sha256": "c90b632279d00d7a1a6dc8d47a2ec283ab3a50e1e19bcf9d493388526f0e6e03"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosPositive_PR_vs_UR_accessibility.png",
+      "destination": "02_PR_vs_UR_within_Fos/F04_FosPositive_PR_vs_UR_accessibility.png",
+      "sha256": "88eceadd159a7c031ccc267a3eeb348f6e94ee1affea710bd671be64ff03a5a3"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosNegative_PR_vs_UR_accessibility.pdf",
+      "destination": "02_PR_vs_UR_within_Fos/F05_FosNegative_PR_vs_UR_accessibility.pdf",
+      "sha256": "8433b628bd3c127fde4d82b4105f1d627b5636a6a76286e0fc7cb5e8c4b43956"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosNegative_PR_vs_UR_accessibility.png",
+      "destination": "02_PR_vs_UR_within_Fos/F05_FosNegative_PR_vs_UR_accessibility.png",
+      "sha256": "6a2f8d606bb9934655ae39557b8085f72125e51039af435f071750ec7e7a952d"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosNegative_PR_vs_UR_relative_accessibility.pdf",
+      "destination": "02_PR_vs_UR_within_Fos/F06_FosNegative_PR_vs_UR_relative_accessibility.pdf",
+      "sha256": "d84661406154e0075942dd6edd2de3b826de2a6435aa42144d33cfeb074f805f"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosNegative_PR_vs_UR_relative_accessibility.png",
+      "destination": "02_PR_vs_UR_within_Fos/F06_FosNegative_PR_vs_UR_relative_accessibility.png",
+      "sha256": "cb2d68dce05ca631ba946952648780e7d1af364d4f990862800f0fc3fb83e6ad"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/AP1_motif_comparison.pdf",
+      "destination": "03_all_DEGs_vs_GO_motifs/F08_AP1_motif_comparison.pdf",
+      "sha256": "086f986ad71c1dcc70f4bbac79518d659ab49c83f4e2796d841b70602b46e7aa"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/AP1_motif_comparison.png",
+      "destination": "03_all_DEGs_vs_GO_motifs/F08_AP1_motif_comparison.png",
+      "sha256": "76b3f2c7dedac11619fd5872327c70f0f1f4d560de28f48fc6fe944390a30401"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/PR_FosPositive_vs_FosNegative_normalization_comparison.pdf",
+      "destination": "04_normalization_checks/S01_PR_FosPositive_vs_FosNegative_normalization_comparison.pdf",
+      "sha256": "fc682e7f0bc44caccd85a00bf0f7259fc9198955e7fef7266ef80366aaf3589f"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/PR_FosPositive_vs_FosNegative_normalization_comparison.png",
+      "destination": "04_normalization_checks/S01_PR_FosPositive_vs_FosNegative_normalization_comparison.png",
+      "sha256": "2d626b10ad6d589900b2212e3bdc2abb2e9af516defff4a28b95a2f83d9307b1"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosPositive_PR_vs_UR_normalization_comparison.pdf",
+      "destination": "04_normalization_checks/S02_FosPositive_PR_vs_UR_normalization_comparison.pdf",
+      "sha256": "729a5ba52c3e723bc44dd5ca6d40f5affa74cb5e3596ac2b02f1d060940f767f"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosPositive_PR_vs_UR_normalization_comparison.png",
+      "destination": "04_normalization_checks/S02_FosPositive_PR_vs_UR_normalization_comparison.png",
+      "sha256": "52786fdddc5576735d8ec12fc0ad4d5e4d9c3b8aad2e84de9fe6c319730d3a83"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosNegative_PR_vs_UR_normalization_comparison.pdf",
+      "destination": "04_normalization_checks/S03_FosNegative_PR_vs_UR_normalization_comparison.pdf",
+      "sha256": "36bccffeb2fb92b94cf9466d210c0a5c13282e988737c9f2fc7ab686888bc0a9"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/plots/FosNegative_PR_vs_UR_normalization_comparison.png",
+      "destination": "04_normalization_checks/S03_FosNegative_PR_vs_UR_normalization_comparison.png",
+      "sha256": "0061b3cf58a4531d10465f62567bc9a3507ed9b19cf6f52cbe0bb23e6dd6720b"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/analysis_summary.tsv",
+      "destination": "source_tables/analysis_summary.tsv",
+      "sha256": "8ccffb36dde01acee396c5cd94178ff3a36ed4d280fa0d9f56ef414a3fa23243"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/tables/DAR_rates_by_DEG_class.tsv",
+      "destination": "source_tables/DAR_rates_by_DEG_class.tsv",
+      "sha256": "c04233cba5e41f25d7b17d3001b68ebef909af25b6ee2c0d0bb6aee11527e318"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/tables/DAR_gene_set_Fisher_tests.tsv",
+      "destination": "source_tables/DAR_gene_set_Fisher_tests.tsv",
+      "sha256": "563f8da041e5481945a8ed0b12f703dcb00db6a0559bd6029fd5c758c218edf3"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/tables/accessibility_by_gene_set_and_animal.tsv",
+      "destination": "source_tables/accessibility_by_gene_set_and_animal.tsv",
+      "sha256": "02f7a1549ce05f913cafac7a0369c73aad02c89eb168d96db9c429066aa138c7"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/tables/accessibility_relative_to_nonDEG.tsv",
+      "destination": "source_tables/accessibility_relative_to_nonDEG.tsv",
+      "sha256": "87e6d2b225d1c0a12ca6bd4076ee34f2b0bb1a2cfcdbd044d6a4a145fe0662e3"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/tables/accessibility_relative_change_summary.tsv",
+      "destination": "source_tables/accessibility_relative_change_summary.tsv",
+      "sha256": "695ae565cd75abdbf0f8dc3907075204c73eacf06bde5293915ca7f21f93f57c"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/tables/accessibility_normalization_sensitivity.tsv",
+      "destination": "source_tables/accessibility_normalization_sensitivity.tsv",
+      "sha256": "1cbe39301227be909c57a72f2431ac7be4802bc2e6a7bf9a8e5ead014938047d"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/motifs/AP1_summary.tsv",
+      "destination": "source_tables/AP1_summary.tsv",
+      "sha256": "16ccbe784fde6651be1e26a25f89a127d950c83cd4b212dba9de62e64d6010d6"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/motifs/AP1_motif_results.tsv",
+      "destination": "source_tables/AP1_motif_results.tsv",
+      "sha256": "cb4418f65f3a68ffc6f5e29c389cc87aacd21b4b16f57b0f36b616fb7d1ad1b2"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/motifs/BLA_set_counts.tsv",
+      "destination": "source_tables/BLA_set_counts.tsv",
+      "sha256": "1a9d1d41e194296a5349a1881dcf818f2f6eaac8f9a79eee6725d83c3890f2bc"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/motifs/PC_set_counts.tsv",
+      "destination": "source_tables/PC_set_counts.tsv",
+      "sha256": "2745f3f9775b8bd083a314583b6dd9f0641034c6dec4859b9f43004c880f4bc5"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/qc/BLA_sample_support.tsv",
+      "destination": "source_tables/BLA_sample_support.tsv",
+      "sha256": "de5f754366337dbd2b7541c8a69ab9fd78a26d0d5510983711aa59bd7485db50"
+    },
+    {
+      "source": "results/reviewer_revision_20261108/qc/PC_sample_support.tsv",
+      "destination": "source_tables/PC_sample_support.tsv",
+      "sha256": "76283f72a27388d76b152f56a2934a92bdc773ffbfab15e70021f3a6264f953c"
+    },
+    {
+      "source": "scripts/plot_reviewer_accessibility_volcanoes.R",
+      "destination": "05_accessibility_volcano_plots/plot_reviewer_accessibility_volcanoes.R",
+      "sha256": "5500c9ea4bca28dd182527d6264a00da38e1df69f92c8a6c29c00cbf8c51793c"
+    },
+    {
+      "source": "scripts/vglut1_volcano_style.R",
+      "destination": "05_accessibility_volcano_plots/vglut1_volcano_style.R",
+      "sha256": "1c2ce16ca024ef275c24b235712560e5b14385b409283a60be1b2283f7c6cf76"
+    },
+    {
+      "source": "scripts/plot_reviewer_accessibility.R",
+      "destination": "plot_reviewer_accessibility.R",
+      "sha256": "d99dce750c585260f9309b8551699f89d6604239b02a98197e8b6c13fd5a8709"
+    },
+    {
+      "source": "scripts/collect_reviewer_core_figures.py",
+      "destination": "collect_reviewer_core_figures.py",
+      "sha256": "666d5c5c7d03e347a21e5b5460f7a09557c21af18e441f4be238027e3bd55bc3"
+    },
+    {
+      "source": "scripts/plot_fos_deg_class_means.R",
+      "destination": "plot_fos_deg_class_means.R",
+      "sha256": "fe951ceb1d5c177825d854e0fa1581163471bdb14eca4e99be7cc4cef2e6fe1b"
+    }
+  ],
+  "files": [
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/F01_PR_FosPositive_vs_FosNegative_accessibility.pdf",
+      "bytes": 7116,
+      "sha256": "55d35cd55a5e4a1cc2d9858b12549b69a8527e40b10aa99d4c0844037771c7c4"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/F01_PR_FosPositive_vs_FosNegative_accessibility.png",
+      "bytes": 120640,
+      "sha256": "351676d4d80d1cc4b60b564a3b8b716f54602f4f7a84554ea03af0f1a4e34e73"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/F02_PR_FosPositive_vs_FosNegative_relative_accessibility.pdf",
+      "bytes": 6492,
+      "sha256": "d482d57d693c01d7ced2a5daa9ffe8d842f617b336df161f7b8924c017f699b0"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/F02_PR_FosPositive_vs_FosNegative_relative_accessibility.png",
+      "bytes": 112846,
+      "sha256": "abb0d33727a09ff7c98c84e14f65e806bfe9ccced0651028ad8eaa70c9af0f1d"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/F02_PR_direct_DEG_vs_nonDEG_accessibility.pdf",
+      "bytes": 7530,
+      "sha256": "cc2542e2984c754854e7cdc843f299f5ae687e6f9f48c6d9c1fb04d56f74f1f2"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/F02_PR_direct_DEG_vs_nonDEG_accessibility.png",
+      "bytes": 145148,
+      "sha256": "a0fdc5ae118af3d5277586573fd43c56ea73fa1cc6e7352109a128aea40f46b2"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/by_DEG_direction/F02_PR_accessibility_by_DEG_direction.pdf",
+      "bytes": 7810,
+      "sha256": "877a908469f2d2a8435f4cb4fe7e330a91633d152bfad13b13439e75e0593f44"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/by_DEG_direction/F02_PR_accessibility_by_DEG_direction.png",
+      "bytes": 152009,
+      "sha256": "3043c2ac080beb654ffcd4dd13590b0e2a1fe377d4bd9177613dcd52f34783ee"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/pooled_DEGs/F02_PR_pooled_DEG_accessibility.pdf",
+      "bytes": 7099,
+      "sha256": "f29854fd51196f256b9a7a7f6321c181d20bedea04ec41b93649adce289112a2"
+    },
+    {
+      "path": "01_Fos_positive_vs_negative_accessibility/pooled_DEGs/F02_PR_pooled_DEG_accessibility.png",
+      "bytes": 130066,
+      "sha256": "91fae2a1dda25665246ee7edd52ca64a3a35d32c3e6f3122070b72c7fb281dd6"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F03_PR_vs_UR_DEG_DAR_counts.pdf",
+      "bytes": 2527,
+      "sha256": "557a675360e75450343c1fd64b4815dc93e8dd8cc918e3fa35aa4befec08d8ad"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F03_PR_vs_UR_DEG_DAR_counts.png",
+      "bytes": 83047,
+      "sha256": "f192821bf7324db1a63cc715cb2b1d01be2c03778a4d038c6c11585e9d5e5593"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F04_FosPositive_PR_vs_UR_accessibility.pdf",
+      "bytes": 7214,
+      "sha256": "c90b632279d00d7a1a6dc8d47a2ec283ab3a50e1e19bcf9d493388526f0e6e03"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F04_FosPositive_PR_vs_UR_accessibility.png",
+      "bytes": 104042,
+      "sha256": "88eceadd159a7c031ccc267a3eeb348f6e94ee1affea710bd671be64ff03a5a3"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F05_FosNegative_PR_vs_UR_accessibility.pdf",
+      "bytes": 8758,
+      "sha256": "8433b628bd3c127fde4d82b4105f1d627b5636a6a76286e0fc7cb5e8c4b43956"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F05_FosNegative_PR_vs_UR_accessibility.png",
+      "bytes": 113490,
+      "sha256": "6a2f8d606bb9934655ae39557b8085f72125e51039af435f071750ec7e7a952d"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F06_FosNegative_PR_vs_UR_relative_accessibility.pdf",
+      "bytes": 7197,
+      "sha256": "d84661406154e0075942dd6edd2de3b826de2a6435aa42144d33cfeb074f805f"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F06_FosNegative_PR_vs_UR_relative_accessibility.png",
+      "bytes": 102460,
+      "sha256": "cb2d68dce05ca631ba946952648780e7d1af364d4f990862800f0fc3fb83e6ad"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F07_PR_vs_UR_DARs_by_DEG_class.pdf",
+      "bytes": 2736,
+      "sha256": "e8d5d76311b30973ea9279b07dff0c506c586e03cb2cc4a4e7de3e49b1ba13f4"
+    },
+    {
+      "path": "02_PR_vs_UR_within_Fos/F07_PR_vs_UR_DARs_by_DEG_class.png",
+      "bytes": 153825,
+      "sha256": "6b839495a4faea2e30d96d79386d693b1969b618d0be69161561e66006798773"
+    },
+    {
+      "path": "03_all_DEGs_vs_GO_motifs/F08_AP1_motif_comparison.pdf",
+      "bytes": 6031,
+      "sha256": "086f986ad71c1dcc70f4bbac79518d659ab49c83f4e2796d841b70602b46e7aa"
+    },
+    {
+      "path": "03_all_DEGs_vs_GO_motifs/F08_AP1_motif_comparison.png",
+      "bytes": 120405,
+      "sha256": "76b3f2c7dedac11619fd5872327c70f0f1f4d560de28f48fc6fe944390a30401"
+    },
+    {
+      "path": "04_normalization_checks/S01_PR_FosPositive_vs_FosNegative_normalization_comparison.pdf",
+      "bytes": 11622,
+      "sha256": "fc682e7f0bc44caccd85a00bf0f7259fc9198955e7fef7266ef80366aaf3589f"
+    },
+    {
+      "path": "04_normalization_checks/S01_PR_FosPositive_vs_FosNegative_normalization_comparison.png",
+      "bytes": 133133,
+      "sha256": "2d626b10ad6d589900b2212e3bdc2abb2e9af516defff4a28b95a2f83d9307b1"
+    },
+    {
+      "path": "04_normalization_checks/S02_FosPositive_PR_vs_UR_normalization_comparison.pdf",
+      "bytes": 8372,
+      "sha256": "729a5ba52c3e723bc44dd5ca6d40f5affa74cb5e3596ac2b02f1d060940f767f"
+    },
+    {
+      "path": "04_normalization_checks/S02_FosPositive_PR_vs_UR_normalization_comparison.png",
+      "bytes": 112942,
+      "sha256": "52786fdddc5576735d8ec12fc0ad4d5e4d9c3b8aad2e84de9fe6c319730d3a83"
+    },
+    {
+      "path": "04_normalization_checks/S03_FosNegative_PR_vs_UR_normalization_comparison.pdf",
+      "bytes": 10494,
+      "sha256": "36bccffeb2fb92b94cf9466d210c0a5c13282e988737c9f2fc7ab686888bc0a9"
+    },
+    {
+      "path": "04_normalization_checks/S03_FosNegative_PR_vs_UR_normalization_comparison.png",
+      "bytes": 122577,
+      "sha256": "0061b3cf58a4531d10465f62567bc9a3507ed9b19cf6f52cbe0bb23e6dd6720b"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/README.md",
+      "bytes": 4041,
+      "sha256": "0cf87e195cca3d807152bcc7cbbee35da42cef69b2cd5b20b230eea0ec0c3c2e"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V01_BLA_FosPositive_PR_vs_UR_ATAC_volcano.pdf",
+      "bytes": 215738,
+      "sha256": "9528e02e8f15fe850d1b1e6d70563d02bef93c09816dcfc90babf3fcff106480"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V01_BLA_FosPositive_PR_vs_UR_ATAC_volcano.png",
+      "bytes": 84112,
+      "sha256": "05e1436238e15cbb98cb7fe494b5131c8870deaa1e17b83b34282e91a80bcfbe"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V02_PC_FosPositive_PR_vs_UR_ATAC_volcano.pdf",
+      "bytes": 430201,
+      "sha256": "524370a96c8e14fee726e2c8925694685ffb8f4fb0393ca59c67d79ee55883fd"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V02_PC_FosPositive_PR_vs_UR_ATAC_volcano.png",
+      "bytes": 86394,
+      "sha256": "47c1d6807681f4819b12e2fda90f14ff0786e4d94094fb622153121ef8faf53f"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V03_BLA_FosNegative_PR_vs_UR_ATAC_volcano.pdf",
+      "bytes": 5484578,
+      "sha256": "d6f9f2888877dd2431a61b9de3617e44fa2c7fd5a5b6708c6a49300dbec7c4ef"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V03_BLA_FosNegative_PR_vs_UR_ATAC_volcano.png",
+      "bytes": 121529,
+      "sha256": "7e9ff83cf5fc5c75e63da1424fd7517213dee58992612fda824a05c1b5dfbfa5"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V04_PC_FosNegative_PR_vs_UR_ATAC_volcano.pdf",
+      "bytes": 5834738,
+      "sha256": "436c1adb2890f0e566b802231dba69d3c1fb366b3ef69a9c9f162b0e9ed95ea0"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V04_PC_FosNegative_PR_vs_UR_ATAC_volcano.png",
+      "bytes": 119944,
+      "sha256": "802264c2b96f0598a685beb014b6e1817feeead0ad6d983ef96c85bc5e8cb14b"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V05_BLA_PR_FosPositive_vs_FosNegative_ATAC_volcano.pdf",
+      "bytes": 5086914,
+      "sha256": "2eb3e868b9a62838959751e963d7b84042b1a2694767cfff4745e182a0909043"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V05_BLA_PR_FosPositive_vs_FosNegative_ATAC_volcano.png",
+      "bytes": 91916,
+      "sha256": "c48a233a082d5a492ff1c55f69b85aad44bc1ce289624266a5ff0ecb0546bb65"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V06_PC_PR_FosPositive_vs_FosNegative_ATAC_volcano.pdf",
+      "bytes": 5620823,
+      "sha256": "7de8d81c810dd1a4507170d0795b8654b76cc523c918cd689afe17aba50955f8"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V06_PC_PR_FosPositive_vs_FosNegative_ATAC_volcano.png",
+      "bytes": 122347,
+      "sha256": "8dce91a4a35d2a8e29162dfa5cdb12babb0c525e8395d4d6aff55f8038760d6b"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V07_Accessibility_volcano_overview.pdf",
+      "bytes": 22608282,
+      "sha256": "d705c6187ae5e64c44bcbd38aa2ea63c631a74a92832edf59879bb56ed980dda"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V07_Accessibility_volcano_overview.png",
+      "bytes": 441862,
+      "sha256": "3e368237c9538f00559899813894c77741b99f2885842fe1e9d24cffc08c280a"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V08_Accessibility_volcano_FDR_overview.pdf",
+      "bytes": 20018876,
+      "sha256": "3e08c769d686075100b3e02086b5198f7dfedb7a7b622b208264246a1a4c6fc6"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/V08_Accessibility_volcano_FDR_overview.png",
+      "bytes": 271370,
+      "sha256": "cafe5eefb5320fafe45051e720060a24482e068d1565c21e4e5a24c76837e469"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/generation.log",
+      "bytes": 2040,
+      "sha256": "fb504ee449a29ec63f787420093a16b85e4bc3c16d7fc2ec94aa0c5def7a055e"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/input_manifest.json",
+      "bytes": 1475,
+      "sha256": "306856642add6baaef24e920ad79f8889bee4bd35a915db561f11e5a5241484c"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/plot_reviewer_accessibility_volcanoes.R",
+      "bytes": 6449,
+      "sha256": "5500c9ea4bca28dd182527d6264a00da38e1df69f92c8a6c29c00cbf8c51793c"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/sessionInfo.txt",
+      "bytes": 1241,
+      "sha256": "d1e20e5b8235d6433cc02463693d02b67efefa5fc002d4045736a801c0534d02"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/significant_ATAC_peaks.tsv",
+      "bytes": 326,
+      "sha256": "25ae50cdb5e4bd6c8a8696e62437ca472e1923079e8c5c747faac11778dae5e9"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/verification.json",
+      "bytes": 621,
+      "sha256": "a4f3eb443aa24796d745a7e7b7c36eba18008a65e7e2e10e5533fb311ac130bb"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/vglut1_volcano_style.R",
+      "bytes": 3775,
+      "sha256": "1c2ce16ca024ef275c24b235712560e5b14385b409283a60be1b2283f7c6cf76"
+    },
+    {
+      "path": "05_accessibility_volcano_plots/volcano_summary.tsv",
+      "bytes": 1323,
+      "sha256": "ceb27e760ddb5ac7811f2a958ef64d0560337a08f250d7d88585d5047af60163"
+    },
+    {
+      "path": "Core_figures.pdf",
+      "bytes": 47629,
+      "sha256": "f994ba889b3926e7fa964eecf8f9bee95183d6bbd1bd5b2bee0f2d34f4684aee"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9647,
+      "sha256": "ce2b8427723274e42e798ba0fdd850ba02cd32e502d0644dfae0533c6e651530"
+    },
+    {
+      "path": "collect_reviewer_core_figures.py",
+      "bytes": 18465,
+      "sha256": "666d5c5c7d03e347a21e5b5460f7a09557c21af18e441f4be238027e3bd55bc3"
+    },
+    {
+      "path": "plot_fos_deg_class_means.R",
+      "bytes": 19562,
+      "sha256": "fe951ceb1d5c177825d854e0fa1581163471bdb14eca4e99be7cc4cef2e6fe1b"
+    },
+    {
+      "path": "plot_reviewer_accessibility.R",
+      "bytes": 5392,
+      "sha256": "d99dce750c585260f9309b8551699f89d6604239b02a98197e8b6c13fd5a8709"
+    },
+    {
+      "path": "source_tables/AP1_motif_results.tsv",
+      "bytes": 33869,
+      "sha256": "cb4418f65f3a68ffc6f5e29c389cc87aacd21b4b16f57b0f36b616fb7d1ad1b2"
+    },
+    {
+      "path": "source_tables/AP1_summary.tsv",
+      "bytes": 3443,
+      "sha256": "16ccbe784fde6651be1e26a25f89a127d950c83cd4b212dba9de62e64d6010d6"
+    },
+    {
+      "path": "source_tables/BLA_sample_support.tsv",
+      "bytes": 969,
+      "sha256": "de5f754366337dbd2b7541c8a69ab9fd78a26d0d5510983711aa59bd7485db50"
+    },
+    {
+      "path": "source_tables/BLA_set_counts.tsv",
+      "bytes": 128,
+      "sha256": "1a9d1d41e194296a5349a1881dcf818f2f6eaac8f9a79eee6725d83c3890f2bc"
+    },
+    {
+      "path": "source_tables/DAR_gene_set_Fisher_tests.tsv",
+      "bytes": 1534,
+      "sha256": "563f8da041e5481945a8ed0b12f703dcb00db6a0559bd6029fd5c758c218edf3"
+    },
+    {
+      "path": "source_tables/DAR_rates_by_DEG_class.tsv",
+      "bytes": 1203,
+      "sha256": "c04233cba5e41f25d7b17d3001b68ebef909af25b6ee2c0d0bb6aee11527e318"
+    },
+    {
+      "path": "source_tables/F02_direct_DEG_vs_nonDEG_CPM.tsv",
+      "bytes": 2027,
+      "sha256": "8403698db2215f26d3d95845c55e54790da84511f8f4f0401046e9f51a294eac"
+    },
+    {
+      "path": "source_tables/F02_pooled_DEG_accessibility_by_animal.tsv",
+      "bytes": 3210,
+      "sha256": "a3f8b0c50d4771584e8db03454173c7c09591ec269ad34693b9f3b02dbf28806"
+    },
+    {
+      "path": "source_tables/F02_pooled_DEG_regional_tests.tsv",
+      "bytes": 1017,
+      "sha256": "beb273c620297ab306a0620baf359db251ca5c7f227c031aafdba17609d918c2"
+    },
+    {
+      "path": "source_tables/F02_pooled_DEG_vs_nonDEG_by_Fos.tsv",
+      "bytes": 1119,
+      "sha256": "5d002827a09a6f32bf87a35386e2dfd854b74ec19cf54703fd6c8824906bd4a1"
+    },
+    {
+      "path": "source_tables/F02_regional_DEG_vs_nonDEG_tests.tsv",
+      "bytes": 1617,
+      "sha256": "13c604abce59dacbd67839e7356c78c1a1a91c31b09e0fe9bfd510bef1309703"
+    },
+    {
+      "path": "source_tables/F02_six_column_means.tsv",
+      "bytes": 542,
+      "sha256": "ee94f91f095e1400a33997cca4454ffcaea9002cd9362a8d1e5e2baea2a08813"
+    },
+    {
+      "path": "source_tables/PC_sample_support.tsv",
+      "bytes": 930,
+      "sha256": "76283f72a27388d76b152f56a2934a92bdc773ffbfab15e70021f3a6264f953c"
+    },
+    {
+      "path": "source_tables/PC_set_counts.tsv",
+      "bytes": 137,
+      "sha256": "2745f3f9775b8bd083a314583b6dd9f0641034c6dec4859b9f43004c880f4bc5"
+    },
+    {
+      "path": "source_tables/accessibility_by_gene_set_and_animal.tsv",
+      "bytes": 21918,
+      "sha256": "02f7a1549ce05f913cafac7a0369c73aad02c89eb168d96db9c429066aa138c7"
+    },
+    {
+      "path": "source_tables/accessibility_normalization_sensitivity.tsv",
+      "bytes": 61154,
+      "sha256": "1cbe39301227be909c57a72f2431ac7be4802bc2e6a7bf9a8e5ead014938047d"
+    },
+    {
+      "path": "source_tables/accessibility_relative_change_summary.tsv",
+      "bytes": 1953,
+      "sha256": "695ae565cd75abdbf0f8dc3907075204c73eacf06bde5293915ca7f21f93f57c"
+    },
+    {
+      "path": "source_tables/accessibility_relative_to_nonDEG.tsv",
+      "bytes": 23606,
+      "sha256": "87e6d2b225d1c0a12ca6bd4076ee34f2b0bb1a2cfcdbd044d6a4a145fe0662e3"
+    },
+    {
+      "path": "source_tables/analysis_summary.tsv",
+      "bytes": 1921,
+      "sha256": "8ccffb36dde01acee396c5cd94178ff3a36ed4d280fa0d9f56ef414a3fa23243"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 2439,
+      "sha256": "af89ecbe838186ce9201f184c45d0ba9219767d0b7b24373309e1f7520de2fc7"
+    },
+    {
+      "path": "visual_QA.json",
+      "bytes": 1797,
+      "sha256": "6f74924e1086ecffb0494b70a3d2579ab547a26a1b71647f312f953936046af2"
+    }
+  ],
+  "redrawn_figures": [
+    {
+      "figure": "F01",
+      "source_table": "source_tables/accessibility_by_gene_set_and_animal.tsv",
+      "source_sha256": "02f7a1549ce05f913cafac7a0369c73aad02c89eb168d96db9c429066aa138c7",
+      "generator": "plot_reviewer_accessibility.R",
+      "format": "unconnected_squares",
+      "animals_per_region": 3,
+      "sample_unit": "library_id and Fos class",
+      "shared_animal": "one animal per library_id, confirmed by user",
+      "one_cell_sample_label": "02BLA*",
+      "previous_plot_source": "results/reviewer_revision_20261108/plots/PR_FosPositive_vs_FosNegative_accessibility.pdf"
+    },
+    {
+      "figure": "F02",
+      "source_table": "source_tables/accessibility_by_gene_set_and_animal.tsv",
+      "source_sha256": "02f7a1549ce05f913cafac7a0369c73aad02c89eb168d96db9c429066aa138c7",
+      "generator": "plot_fos_deg_class_means.R",
+      "format": "Six column positions per region and peak set. Separate upregulated, downregulated and non-DEG means within Fos+ and Fos-, with individual animal observations.",
+      "animals_per_region": 3,
+      "sample_unit": "library_id and Fos class",
+      "shared_animal": "one animal per library_id, confirmed by user",
+      "one_cell_sample_label": "open square, identified in caption as 02BLA",
+      "previous_plot_source": "results/reviewer_revision_20261108/plots/PR_FosPositive_vs_FosNegative_relative_accessibility.pdf",
+      "current_pdf": "01_Fos_positive_vs_negative_accessibility/F02_PR_direct_DEG_vs_nonDEG_accessibility.pdf",
+      "current_png": "01_Fos_positive_vs_negative_accessibility/F02_PR_direct_DEG_vs_nonDEG_accessibility.png",
+      "direct_comparisons": "source_tables/F02_direct_DEG_vs_nonDEG_CPM.tsv",
+      "archived_ratio_pdf": "01_Fos_positive_vs_negative_accessibility/F02_PR_FosPositive_vs_FosNegative_relative_accessibility.pdf",
+      "regional_and_interaction_tests": "source_tables/F02_regional_DEG_vs_nonDEG_tests.tsv",
+      "regional_test_weighting": "equal weight for Fos-positive and Fos-negative within each animal",
+      "column_order": [
+        "upregulated Fos+",
+        "downregulated Fos+",
+        "non-DEG Fos+",
+        "upregulated Fos-",
+        "downregulated Fos-",
+        "non-DEG Fos-"
+      ],
+      "animal_values": "source_tables/accessibility_by_gene_set_and_animal.tsv",
+      "companion_by_direction_pdf": "01_Fos_positive_vs_negative_accessibility/by_DEG_direction/F02_PR_accessibility_by_DEG_direction.pdf",
+      "companion_by_direction_png": "01_Fos_positive_vs_negative_accessibility/by_DEG_direction/F02_PR_accessibility_by_DEG_direction.png",
+      "DEG_definition": "Upregulated: RNA FDR < 0.05 and logFC >= 0.5. Downregulated: RNA FDR < 0.05 and logFC <= -0.5. Non-DEG: RNA FDR >= 0.05.",
+      "animal_values_contrast": "PR_FosPositive_vs_FosNegative",
+      "six_column_means": "source_tables/F02_six_column_means.tsv",
+      "companion_pooled_pdf": "01_Fos_positive_vs_negative_accessibility/pooled_DEGs/F02_PR_pooled_DEG_accessibility.pdf",
+      "companion_pooled_png": "01_Fos_positive_vs_negative_accessibility/pooled_DEGs/F02_PR_pooled_DEG_accessibility.png"
+    }
+  ]
+}

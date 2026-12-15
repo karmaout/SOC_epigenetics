@@ -1,0 +1,32 @@
+   region                      contrast
+   <char>                        <char>
+1:    BLA          FosPositive_PR_vs_UR
+2:     PC          FosPositive_PR_vs_UR
+3:    BLA          FosNegative_PR_vs_UR
+4:     PC          FosNegative_PR_vs_UR
+5:    BLA PR_FosPositive_vs_FosNegative
+6:     PC PR_FosPositive_vs_FosNegative
+                                                                                           source
+                                                                                           <char>
+1:          results/reviewer_revision_20261108/tables/BLA_FosPositive_PR_vs_UR_all_cells_ATAC.tsv
+2:           results/reviewer_revision_20261108/tables/PC_FosPositive_PR_vs_UR_all_cells_ATAC.tsv
+3:          results/reviewer_revision_20261108/tables/BLA_FosNegative_PR_vs_UR_all_cells_ATAC.tsv
+4:           results/reviewer_revision_20261108/tables/PC_FosNegative_PR_vs_UR_all_cells_ATAC.tsv
+5: results/reviewer_revision_20261108/tables/BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC.tsv
+6:  results/reviewer_revision_20261108/tables/PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC.tsv
+   n_tested n_higher n_lower    minimum_P minimum_FDR n_target n_reference
+      <int>    <int>   <int>        <num>       <num>    <int>       <int>
+1:     3848        0       0 1.009316e-03 0.998345988        3           3
+2:     7851        0       0 8.700077e-04 0.999929418        3           3
+3:   101454        0       0 8.427174e-07 0.085497054        3           3
+4:   108274        0       0 5.718077e-06 0.386455937        3           3
+5:    92774        0       0 1.972898e-03 0.986033111        3           3
+6:   101818        0       1 1.228428e-08 0.001250761        3           3
+                                    model
+                                   <char>
+1: Unpaired PR versus UR within Fos class
+2: Unpaired PR versus UR within Fos class
+3: Unpaired PR versus UR within Fos class
+4: Unpaired PR versus UR within Fos class
+5:             Paired by animal within PR
+6:             Paired by animal within PR

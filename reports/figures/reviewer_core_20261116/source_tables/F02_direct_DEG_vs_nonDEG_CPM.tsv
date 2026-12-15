@@ -1,0 +1,17 @@
+region	scope	fos	category	animals	animals_with_DEGs	DEG_genes	nonDEG_genes	mean_DEG_CPM	mean_nonDEG_CPM	DEG_minus_nonDEG_CPM	P_two_sided_signflip	FDR_BH_within_scope
+"BLA"	"promoter"	"Fos_negative"	"Upregulated"	3	3	6	8315	31.6507020784586	40.7082011990597	-9.05749912060113	0.25	0.3
+"BLA"	"promoter"	"Fos_negative"	"Downregulated"	3	0	0	8315	NA	40.7082011990597	NA	NA	NA
+"BLA"	"promoter"	"Fos_positive"	"Upregulated"	3	3	6	8315	18.741845310373	23.1803769876596	-4.43853167728662	0.75	0.75
+"BLA"	"promoter"	"Fos_positive"	"Downregulated"	3	0	0	8315	NA	23.1803769876596	NA	NA	NA
+"pPC"	"promoter"	"Fos_negative"	"Upregulated"	3	3	239	9637	37.9301335850598	34.9557903709977	2.97434321406216	0.25	0.3
+"pPC"	"promoter"	"Fos_negative"	"Downregulated"	3	3	165	9637	30.5746525007412	34.9557903709977	-4.38113787025647	0.25	0.3
+"pPC"	"promoter"	"Fos_positive"	"Upregulated"	3	3	239	9637	18.1947137076303	16.0738833029759	2.12083040465443	0.25	0.3
+"pPC"	"promoter"	"Fos_positive"	"Downregulated"	3	3	165	9637	14.1012970019167	16.0738833029759	-1.9725863010592	0.25	0.3
+"BLA"	"all_linked_peaks"	"Fos_negative"	"Upregulated"	3	3	6	9012	24.3957018033531	26.1945419376794	-1.79884013432627	0.25	0.375
+"BLA"	"all_linked_peaks"	"Fos_negative"	"Downregulated"	3	0	0	9012	NA	26.1945419376794	NA	NA	NA
+"BLA"	"all_linked_peaks"	"Fos_positive"	"Upregulated"	3	3	6	9012	16.6902127976907	14.8337223201936	1.85649047749703	0.75	0.75
+"BLA"	"all_linked_peaks"	"Fos_positive"	"Downregulated"	3	0	0	9012	NA	14.8337223201936	NA	NA	NA
+"pPC"	"all_linked_peaks"	"Fos_negative"	"Upregulated"	3	3	251	10687	20.6236567545964	22.5423636994483	-1.9187069448519	0.25	0.375
+"pPC"	"all_linked_peaks"	"Fos_negative"	"Downregulated"	3	3	177	10687	16.9354202090318	22.5423636994483	-5.60694349041643	0.25	0.375
+"pPC"	"all_linked_peaks"	"Fos_positive"	"Upregulated"	3	3	251	10687	10.369542237175	10.580781707538	-0.211239470363003	0.5	0.6
+"pPC"	"all_linked_peaks"	"Fos_positive"	"Downregulated"	3	3	177	10687	7.98121327655412	10.580781707538	-2.59956843098389	0.25	0.375

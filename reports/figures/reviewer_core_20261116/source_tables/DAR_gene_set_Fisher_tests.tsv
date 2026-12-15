@@ -1,0 +1,13 @@
+region	contrast	gene_set	reference	n_genes	n_genes_with_DAR	n_reference_genes	n_reference_with_DAR	pvalue	odds_ratio	interpretation	BH_qvalue
+"BLA"	"FosPositive_PR_vs_UR"	"Upregulated"	"Non-DEG"	0	0	557	0	NA	NA	"No genes in target category"	NA
+"BLA"	"FosPositive_PR_vs_UR"	"Downregulated"	"Non-DEG"	0	0	557	0	NA	NA	"No genes in target category"	NA
+"BLA"	"FosNegative_PR_vs_UR"	"Upregulated"	"Non-DEG"	29	0	9509	0	NA	NA	"No DAR-positive genes; no enrichment information"	NA
+"BLA"	"FosNegative_PR_vs_UR"	"Downregulated"	"Non-DEG"	574	0	9509	0	NA	NA	"No DAR-positive genes; no enrichment information"	NA
+"BLA"	"PR_FosPositive_vs_FosNegative"	"Upregulated"	"Non-DEG"	6	0	8984	0	NA	NA	"No DAR-positive genes; no enrichment information"	NA
+"BLA"	"PR_FosPositive_vs_FosNegative"	"Downregulated"	"Non-DEG"	0	0	8984	0	NA	NA	"No genes in target category"	NA
+"PC"	"FosPositive_PR_vs_UR"	"Upregulated"	"Non-DEG"	0	0	2784	0	NA	NA	"No genes in target category"	NA
+"PC"	"FosPositive_PR_vs_UR"	"Downregulated"	"Non-DEG"	0	0	2784	0	NA	NA	"No genes in target category"	NA
+"PC"	"FosNegative_PR_vs_UR"	"Upregulated"	"Non-DEG"	0	0	11672	0	NA	NA	"No genes in target category"	NA
+"PC"	"FosNegative_PR_vs_UR"	"Downregulated"	"Non-DEG"	0	0	11672	0	NA	NA	"No genes in target category"	NA
+"PC"	"PR_FosPositive_vs_FosNegative"	"Upregulated"	"Non-DEG"	251	0	10655	0	NA	NA	"No DAR-positive genes; no enrichment information"	NA
+"PC"	"PR_FosPositive_vs_FosNegative"	"Downregulated"	"Non-DEG"	177	0	10655	0	NA	NA	"No DAR-positive genes; no enrichment information"	NA

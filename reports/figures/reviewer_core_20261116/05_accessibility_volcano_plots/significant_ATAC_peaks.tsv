@@ -1,0 +1,2 @@
+logFC	logCPM	F	PValue	FDR	id	category	gene	SYMBOL	geneId	annotation	distanceToTSS	status	comparison
+-1.7549029963596	8.41407532325505	32.5081492126384	1.2284279327878e-08	0.00125076075260588	9-10664563-10665456	Downregulated		Girdinl1	ENSRNOG00000048686	Promoter (<=1kb)	0	Lower accessibility	PC_PR_FosPositive_vs_FosNegative

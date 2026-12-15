@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-11-17T19:55:47.433523+00:00",
+  "source_hashes_verified": 63,
+  "manuscript_models": {
+    "BLA": 11,
+    "pPC": 14
+  },
+  "comparisons": 6,
+  "full_rows_checked": 6294,
+  "displayed_rows_checked": 75,
+  "matched_workbook_logo_anchors": 75,
+  "combined_pdf_pages": 6,
+  "full_database_size_per_run": 1049,
+  "individual_png_dpi": 300,
+  "displayed_order": "HOMER q ascending, then original HOMER rank",
+  "table_captions": 0,
+  "formula_errors": 0,
+  "reran_HOMER": false
+}

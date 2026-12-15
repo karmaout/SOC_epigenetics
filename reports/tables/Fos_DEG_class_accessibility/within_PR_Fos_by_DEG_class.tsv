@@ -1,0 +1,5 @@
+region	scope	animals	mapped_up	mapped_down	mapped_nonDEG	up_FosPos_minus_FosNeg_log2	down_FosPos_minus_FosNeg_log2	sign_patterns	joint_sum_squared_mean_differences	exploratory_joint_P
+"BLA"	"all_linked_peaks"	3	6	0	9012	0.29295364180979	NA	8	0.0858218362496188	0.5
+"BLA"	"promoter"	3	6	0	8315	-0.0444142817832294	NA	8	0.0019726284263201	0.75
+"pPC"	"all_linked_peaks"	3	251	177	10687	0.105535190704566	0.008936384249258	8	0.0112175354404994	0.25
+"pPC"	"promoter"	3	239	165	9637	0.0809677012462181	0.0172268027900059	8	0.00685253137946259	0.5
