@@ -2,6 +2,8 @@
 
 VGLUT1 RNA and ATAC analyses of the basolateral amygdala (BLA) and posterior piriform cortex (pPC) in second-order conditioning. `PC` in filenames refers to pPC.
 
+The manuscript uses software release v1.0.0 and sequencing dataset GSE280826. [Archived software on Zenodo](https://doi.org/10.5281/zenodo.25250565) · [Sequencing data in GEO](https://identifiers.org/geo:GSE280826)
+
 ## Start here
 
 | Read | Purpose |

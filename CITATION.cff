@@ -6,6 +6,8 @@ authors:
   - family-names: Qin
     given-names: Tian
 version: "1.0.0"
+date-released: "2026-12-15"
+doi: "10.5281/zenodo.25250565"
 license: MIT
 repository-code: "https://github.com/karmaout/SOC_epigenetics"
 abstract: >-
