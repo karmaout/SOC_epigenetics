@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release when using these analyses."
+title: "SOC_epigenetics analysis code for higher-order threat learning"
+type: software
+authors:
+  - family-names: Qin
+    given-names: Tian
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/karmaout/SOC_epigenetics"
+abstract: >-
+  Analysis code for single-nucleus RNA expression and chromatin accessibility
+  in VGLUT1 neurons from the rat basolateral amygdala and posterior piriform
+  cortex during second-order threat conditioning. The analyses use sequencing
+  data deposited in the Gene Expression Omnibus under GSE280826.
