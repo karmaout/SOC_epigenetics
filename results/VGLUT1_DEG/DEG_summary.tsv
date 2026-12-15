@@ -1,0 +1,5 @@
+region	contrast	phase	animals_paired	animals_unpaired	nuclei_paired	nuclei_unpaired	genes_before_filter	genes_tested	up	down	FDR_below_0.05	min_FDR
+BLA	PA vs UA	acquisition	3	3	852	539	25627	10611	0	0	0	0.999984050801079
+BLA	PR vs UR	retrieval	3	3	2491	429	25627	11285	27	629	656	0.0147747635764027
+pPC	PA vs UA	acquisition	3	3	2488	2092	25627	13393	0	0	0	0.999946519876379
+pPC	PR vs UR	retrieval	3	3	2353	2308	25627	13255	0	0	0	0.999810682491339

@@ -1,0 +1,4 @@
+region	numerator	denominator	peak_mRatBN7_2_1based	ATAC_log2FC	ATAC_BH_FDR	Signac_nearest_gene	Signac_distance_to_feature_bp	ChIPseeker_annotation	ChIPseeker_gene	ChIPseeker_distance_to_TSS_bp
+BLA	P_A	U_A	1-209640368-209641260	1.57380282747817	7.12442452643935e-06	Fam111a	0	Promoter (<=1kb)	Fam111a	0
+BLA	P_A	U_A	1-209659690-209660575	1.40889636101797	0.0372994594242352	Fam111a	3142	Distal Intergenic	Glyatl1	-6766
+pPC	P_A	U_A	1-209641991-209642814	1.97521455345979	0.00138139588525134	Fam111a	0	Promoter (1-2kb)	Fam111a	1038
