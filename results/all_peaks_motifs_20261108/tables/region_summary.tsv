@@ -1,0 +1,3 @@
+region	n_models	n_vertebrate_models	n_significant_HOMER	n_significant_standard_BH	n_vertebrate_significant_HOMER	n_AP1_significant_HOMER	n_AP1_significant_standard_BH
+BLA	1049	473	568	568	296	8	8
+PC	1049	473	606	606	313	8	8

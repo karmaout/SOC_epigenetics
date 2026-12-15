@@ -1,0 +1,10 @@
+{
+  "region": "BLA",
+  "n_peaks_input": 106444,
+  "n_targets_retained": 106444,
+  "n_controls_retained": 97925,
+  "n_motif_entries": 1049,
+  "n_distinct_motif_names": 1047,
+  "input_hashes_match": true,
+  "known_results_sha256": "743e2bbfe13567a34096ac7c0f095dab9b3facdc7dfbd842adef1005b9197b1e"
+}

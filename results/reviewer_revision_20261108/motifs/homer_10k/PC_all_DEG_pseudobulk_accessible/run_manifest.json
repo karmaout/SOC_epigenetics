@@ -1,0 +1,29 @@
+{
+  "region": "PC",
+  "gene_set": "all_DEG_pseudobulk",
+  "background": "accessible",
+  "n_target": 4199,
+  "n_background": 9598,
+  "n_known_motifs": 1049,
+  "background_pool": 10000,
+  "background_seed": 20261108,
+  "command": [
+    "/private/tmp/soc_homer_20261108/bin/findMotifs.pl",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/PC_all_DEG_pseudobulk_accessible_target.fa",
+    "fasta",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_10k/PC_all_DEG_pseudobulk_accessible",
+    "-fastaBg",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/PC_all_DEG_pseudobulk_accessible_background.fa",
+    "-nomotif",
+    "-nogo",
+    "-b",
+    "-mset",
+    "all",
+    "-p",
+    "2",
+    "-nofacts"
+  ],
+  "target_sha256": "cf8b9e0a1252af4e2d2ff794643a2e708905169a1387a54301f2c35d3b609214",
+  "background_sha256": "d30c21fd319f9a9793d789d67c3a576f7de639635df15287c25ce873969b2f2c",
+  "result_sha256": "499e9b6d3f7c09672283f8f2087202fd7fe946863dd47010850d0a9c555376d9"
+}

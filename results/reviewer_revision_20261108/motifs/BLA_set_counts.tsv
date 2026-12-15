@@ -1,0 +1,5 @@
+set	n_genes	n_peaks
+"all_DEG_pseudobulk"	6	81
+"all_DEG_celllevel"	34	290
+"GO_subset_celllevel"	6	71
+"GO_subset_pseudobulk"	2	14

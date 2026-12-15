@@ -1,0 +1,7 @@
+key	library_id	behavior_group	fos	n_cells	low_cells_lt5	rna_counts	atac_counts	group	lib.size	norm.factors
+"90BLA__Fos_negative"	"90BLA"	"U_R"	"Fos_negative"	91	FALSE	776931	620750	"reference"	617753	1.06178292889377
+"93BLA__Fos_negative"	"93BLA"	"U_R"	"Fos_negative"	149	FALSE	807533	1236883	"reference"	1229297	1.00790353319045
+"95BLA__Fos_negative"	"95BLA"	"U_R"	"Fos_negative"	172	FALSE	2127785	2389826	"reference"	2379301	1.00015713257949
+"02BLA__Fos_negative"	"02BLA"	"P_R"	"Fos_negative"	172	FALSE	1762806	1752231	"target"	1745453	0.97242139191912
+"82BLA__Fos_negative"	"82BLA"	"P_R"	"Fos_negative"	914	FALSE	7287992	9301445	"target"	9257909	0.977588770539565
+"91BLA__Fos_negative"	"91BLA"	"P_R"	"Fos_negative"	1350	FALSE	8864472	15048362	"target"	14962495	0.982802718222568

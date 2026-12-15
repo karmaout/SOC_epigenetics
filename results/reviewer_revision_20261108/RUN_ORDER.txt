@@ -1,0 +1,36 @@
+Run from the SOC_epigenetics project directory.
+
+RNA, ATAC, and figures (original RDS and copied annotation inputs required):
+Rscript scripts/run_reviewer_rna_atac.R
+Rscript scripts/summarize_reviewer_coordination.R
+Rscript scripts/check_reviewer_atac_normalization.R
+Rscript scripts/plot_reviewer_accessibility.R
+
+Footprinting provenance audit (uses the frozen remote_evidence.json and the
+original Desktop BH-corrected tables; does not rerun footprinting):
+python3 scripts/audit_reviewer_footprinting.py
+
+Motifs (all extracted reference sequences are retained in motifs/sequences/):
+If any BED input changes, rerun extract_reviewer_motif_sequences.py on the
+reference host and refresh motifs/sequences/ first. Input hashes reject stale extracts.
+python3 scripts/run_reviewer_homer_local.py
+python3 scripts/verify_reviewer_results.py
+Rscript scripts/summarize_reviewer_motifs.R
+python3 scripts/build_reviewer_results_report.py
+
+The local HOMER installation is /private/tmp/soc_homer_20261108.
+Rebuild if this temporary directory is removed:
+1. Extract inputs/homer_v5.1_recovered_source.tar.gz into that directory.
+2. In text files in bin/, replace /home/tqin/software/homer/./ with the new root.
+3. In cpp/, compile:
+   make -j4 homer2.o Motif2.o Hashtable.o statistics.o homerTools.o SeqTag.o Clustering.o DEBUG='-O2 -w'
+   g++ homer2.o Motif2.o Hashtable.o statistics.o -lpthread -lm -O2 -o ../bin/homer2
+   g++ homerTools.o SeqTag.o Motif2.o Clustering.o Hashtable.o statistics.o -lpthread -lm -O2 -o ../bin/homerTools
+
+The script run_reviewer_homer.sh was the attempted HPC submission, which was
+cancelled because compute nodes were closed/unavailable. It did not generate
+the final results. The 100k local attempt was also stopped before completion;
+its files are marked aborted_100k_partial_outputs and must not be interpreted.
+Final motif outputs are only in motifs/homer_10k/.
+
+No original RDS, historical analysis results, or manuscript files were changed.

@@ -1,0 +1,13 @@
+region	condition	library	n_expected	n_observed	barcode_set_identical
+BLA	U_R	90BLA	94	94	True
+BLA	U_R	93BLA	156	156	True
+BLA	U_R	95BLA	179	179	True
+BLA	P_R	02BLA	173	173	True
+BLA	P_R	91BLA	1374	1374	True
+BLA	P_R	82BLA	944	944	True
+PC	U_R	95PC	340	340	True
+PC	U_R	93PC	1125	1125	True
+PC	U_R	90PC	843	843	True
+PC	P_R	91PC	698	698	True
+PC	P_R	82PC	842	842	True
+PC	P_R	02PC	813	813	True

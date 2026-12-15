@@ -1,0 +1,48 @@
+   region n_models n_vertebrate_models n_significant_HOMER
+   <char>    <int>               <int>               <int>
+1:    BLA     1049                 473                 568
+2:     PC     1049                 473                 606
+   n_significant_standard_BH n_vertebrate_significant_HOMER
+                       <int>                          <int>
+1:                       568                            296
+2:                       606                            313
+   n_AP1_significant_HOMER n_AP1_significant_standard_BH
+                     <int>                         <int>
+1:                       8                             8
+2:                       8                             8
+    region motif_label target_percent background_percent fold_enrichment
+    <char>      <fctr>          <num>              <num>           <num>
+ 1:    BLA         Fos          11.59               4.17        2.779890
+ 2:    BLA        Fra2           9.91               3.30        3.004761
+ 3:    BLA        Fra1          11.19               4.18        2.674565
+ 4:    BLA       Fosl2           7.60               2.25        3.371731
+ 5:    BLA        JunB          10.84               4.16        2.605194
+ 6:    BLA        AP-1          13.14               5.71        2.299767
+ 7:    BLA     Jun-AP1           6.09               1.58        3.849522
+ 8:    BLA        JunD           1.27               0.51        2.494469
+ 9:     PC         Fos          11.34               4.09        2.772491
+10:     PC        Fra2           9.75               3.24        3.005464
+11:     PC        Fra1          10.95               4.09        2.676309
+12:     PC       Fosl2           7.60               2.22        3.415411
+13:     PC        JunB          10.69               4.08        2.618461
+14:     PC     Jun-AP1           6.09               1.57        3.889748
+15:     PC        AP-1          12.85               5.60        2.292936
+16:     PC        JunD           1.22               0.48        2.531666
+    q_HOMER_reported
+               <num>
+ 1:                0
+ 2:                0
+ 3:                0
+ 4:                0
+ 5:                0
+ 6:                0
+ 7:                0
+ 8:                0
+ 9:                0
+10:                0
+11:                0
+12:                0
+13:                0
+14:                0
+15:                0
+16:                0

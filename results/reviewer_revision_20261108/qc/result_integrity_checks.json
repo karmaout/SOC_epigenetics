@@ -1,0 +1,125 @@
+{
+  "differential_tables": [
+    {
+      "table": "BLA_FosPositive_PR_vs_UR_all_cells_RNA.tsv",
+      "rows": 1544,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosPositive_PR_vs_UR_all_cells_ATAC.tsv",
+      "rows": 3848,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA.tsv",
+      "rows": 3546,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC.tsv",
+      "rows": 23060,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosNegative_PR_vs_UR_all_cells_RNA.tsv",
+      "rows": 11298,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosNegative_PR_vs_UR_all_cells_ATAC.tsv",
+      "rows": 101454,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA.tsv",
+      "rows": 11298,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC.tsv",
+      "rows": 101454,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA.tsv",
+      "rows": 9980,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC.tsv",
+      "rows": 92774,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA.tsv",
+      "rows": 12463,
+      "counts_match": true
+    },
+    {
+      "table": "BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC.tsv",
+      "rows": 104873,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosPositive_PR_vs_UR_all_cells_RNA.tsv",
+      "rows": 5144,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosPositive_PR_vs_UR_all_cells_ATAC.tsv",
+      "rows": 7851,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA.tsv",
+      "rows": 6170,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC.tsv",
+      "rows": 16078,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosNegative_PR_vs_UR_all_cells_RNA.tsv",
+      "rows": 13228,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosNegative_PR_vs_UR_all_cells_ATAC.tsv",
+      "rows": 108274,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA.tsv",
+      "rows": 13228,
+      "counts_match": true
+    },
+    {
+      "table": "PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC.tsv",
+      "rows": 108274,
+      "counts_match": true
+    },
+    {
+      "table": "PC_PR_FosPositive_vs_FosNegative_all_cells_RNA.tsv",
+      "rows": 12572,
+      "counts_match": true
+    },
+    {
+      "table": "PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC.tsv",
+      "rows": 101818,
+      "counts_match": true
+    },
+    {
+      "table": "PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA.tsv",
+      "rows": 12572,
+      "counts_match": true
+    },
+    {
+      "table": "PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC.tsv",
+      "rows": 101818,
+      "counts_match": true
+    }
+  ],
+  "cell_classification_and_replicate_counts_match": true
+}

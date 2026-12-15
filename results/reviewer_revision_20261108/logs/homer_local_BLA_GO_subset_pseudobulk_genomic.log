@@ -1,0 +1,113 @@
+
+Selected Options:
+	Input file = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_pseudobulk_genomic_target.fa
+	Promoter Set = fasta
+	Output Directory = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_local/BLA_GO_subset_pseudobulk_genomic
+	Will use FASTA files for motif finding
+		Target Sequences = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_pseudobulk_genomic_target.fa
+		Background Sequences = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_pseudobulk_genomic_background.fa
+	Will not run homer for de novo motifs
+	Will Skip Gene Ontology Analysis
+	Using Binomial Distribution for p-values (instead of hypergeometric)
+	Using 2 CPUs
+	Using custom gene IDs for GO analysis
+	Parsing FASTA format files...
+	Found 14 sequences
+	Found 100000 sequences
+
+	Progress: Step4 - removing redundant promoters
+
+	Progress: Step5 - adjusting background sequences for GC/CpG content...
+
+	Sequences processed:
+		Auto detected maximum sequence length of 201 bp
+		100000
+		100014 total
+
+	Frequency Bins: 0.2 0.25 0.3 0.35 0.4 0.45 0.5 0.6 0.7 0.8
+	Freq	Bin	Count
+	0.2	0	108
+	0.25	1	1058
+	0.3	2	4894
+	0.35	3	13032
+	0.4	4	23016
+	0.45	5	22728
+	0.5	6	19375
+	0.6	7	14585
+	0.7	8	1060
+	0.8	9	146
+	10	10	12
+	Bin	# Targets	# Background	Background Weight
+	5	1	22727	0.182
+	6	2	19373	0.427
+	7	6	14579	1.701
+	8	1	1059	3.904
+	9	4	142	116.459
+
+	Normalizing lower order oligos using homer2
+
+	Reading input files...
+	57894 total sequences read
+	Autonormalization: 1-mers (4 total)
+		A	20.45%	20.91%	0.978
+		C	29.55%	29.09%	1.016
+		G	29.55%	29.09%	1.016
+		T	20.45%	20.91%	0.978
+	Autonormalization: 2-mers (16 total)
+		AA	4.72%	4.59%	1.029
+		CA	6.42%	7.19%	0.894
+		GA	6.34%	6.23%	1.018
+		TA	2.91%	2.89%	1.005
+		AC	4.20%	4.97%	0.845
+		CC	10.07%	9.62%	1.046
+		GC	8.94%	8.28%	1.080
+		TC	6.34%	6.23%	1.018
+		AG	7.47%	7.84%	0.953
+		CG	5.60%	4.45%	1.258
+		GG	10.07%	9.62%	1.046
+		TG	6.42%	7.19%	0.894
+		AT	4.13%	3.51%	1.176
+		CT	7.47%	7.84%	0.953
+		GT	4.20%	4.97%	0.845
+		TT	4.72%	4.59%	1.029
+	Autonormalization: 3-mers (64 total)
+	Normalization weights can be found in file: /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_local/BLA_GO_subset_pseudobulk_genomic/seq.autonorm.tsv
+	Converging on autonormalization solution:
+	...............................................................................
+	Final normalization:	Autonormalization: 1-mers (4 total)
+		A	20.45%	20.66%	0.990
+		C	29.55%	29.34%	1.007
+		G	29.55%	29.34%	1.007
+		T	20.45%	20.66%	0.990
+	Autonormalization: 2-mers (16 total)
+		AA	4.72%	4.79%	0.986
+		CA	6.42%	6.56%	0.979
+		GA	6.34%	6.30%	1.006
+		TA	2.91%	3.00%	0.969
+		AC	4.20%	4.48%	0.936
+		CC	10.07%	9.87%	1.020
+		GC	8.94%	8.69%	1.028
+		TC	6.34%	6.30%	1.006
+		AG	7.47%	7.52%	0.993
+		CG	5.60%	5.40%	1.038
+		GG	10.07%	9.87%	1.020
+		TG	6.42%	6.56%	0.979
+		AT	4.13%	3.86%	1.069
+		CT	7.47%	7.52%	0.993
+		GT	4.20%	4.48%	0.936
+		TT	4.72%	4.79%	0.986
+	Autonormalization: 3-mers (64 total)
+
+	Progress: Step6 - Gene Ontology Enrichment Analysis
+	Skipping...
+
+	Progress: Step7 - Known motif enrichment
+
+	Reading input files...
+	57894 total sequences read
+	1049 motifs loaded
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 1049 motif(s)
+	|0%                                    50%                                  100%|
+	=======================================

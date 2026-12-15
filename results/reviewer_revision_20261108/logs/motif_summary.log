@@ -1,0 +1,130 @@
+    region             gene_set         background n_target_input
+    <char>               <char>             <char>          <int>
+ 1:    BLA   all_DEG_pseudobulk            genomic             81
+ 2:    BLA   all_DEG_pseudobulk         accessible             81
+ 3:    BLA GO_subset_pseudobulk            genomic             14
+ 4:    BLA GO_subset_pseudobulk         accessible             14
+ 5:    BLA    all_DEG_celllevel            genomic            290
+ 6:    BLA    all_DEG_celllevel         accessible            290
+ 7:    BLA  GO_subset_celllevel            genomic             71
+ 8:    BLA  GO_subset_celllevel         accessible             71
+ 9:    BLA        historical_GO            genomic            325
+10:    BLA        historical_GO         accessible            325
+11:     PC   all_DEG_pseudobulk            genomic           4199
+12:     PC   all_DEG_pseudobulk         accessible           4199
+13:     PC GO_subset_pseudobulk            genomic            292
+14:     PC GO_subset_pseudobulk         accessible            292
+15:     PC    all_DEG_celllevel            genomic            984
+16:     PC    all_DEG_celllevel         accessible            984
+17:     PC  GO_subset_celllevel            genomic            256
+18:     PC  GO_subset_celllevel         accessible            256
+19:     PC        historical_GO            genomic            375
+20:     PC        historical_GO         accessible            375
+21:    BLA        historical_GO historical_genomic             NA
+22:     PC        historical_GO historical_genomic             NA
+    region             gene_set         background n_target_input
+    <char>               <char>             <char>          <int>
+    n_target_after_GC n_target_HOMER_header n_background_input
+                <int>                 <num>              <int>
+ 1:                81                    81              10000
+ 2:                81                    81               9992
+ 3:                14                    14              10000
+ 4:                14                    14               9998
+ 5:               288                   288              10000
+ 6:               290                   290               9975
+ 7:                71                    71              10000
+ 8:                71                    71               9994
+ 9:               324                   324               9999
+10:               325                   325               9970
+11:              4167                  4164               9993
+12:              4199                  4200               9598
+13:               292                   292               9999
+14:               292                   292               9969
+15:               980                   980               9997
+16:               984                   984               9921
+17:               256                   256               9999
+18:               256                   256               9972
+19:               375                   375               9999
+20:               375                   375               9960
+21:                NA                   325                 NA
+22:                NA                   375                 NA
+    n_target_after_GC n_target_HOMER_header n_background_input
+                <int>                 <num>              <int>
+    n_background_after_GC n_background_HOMER_header n_AP1_motifs n_AP1_q_lt_005
+                    <int>                     <num>        <int>          <int>
+ 1:                  9396                      6607            8              1
+ 2:                  9865                      9623            8              0
+ 3:                  5894                      4314            8              0
+ 4:                  8283                      6897            8              0
+ 5:                  9396                      6327            8              7
+ 6:                  9908                      9774            8              0
+ 7:                  9396                      5890            8              0
+ 8:                  9867                      9396            8              0
+ 9:                  9890                      6702            8              7
+10:                  9967                      9841            8              0
+11:                  9981                      7365            8              8
+12:                  9598                      9599            8              0
+13:                  9890                      6622            8              7
+14:                  9909                      9674            8              0
+15:                  9888                      6971            8              8
+16:                  9920                      9870            8              0
+17:                  9890                      6624            8              7
+18:                  9912                      9685            8              0
+19:                  9890                      6935            8              7
+20:                  9900                      9790            8              0
+21:                    NA                     92235            8              7
+22:                    NA                     92872            8              7
+    n_background_after_GC n_background_HOMER_header n_AP1_motifs n_AP1_q_lt_005
+                    <int>                     <num>        <int>          <int>
+    n_AP1_standard_BH_lt_005                                        best_motif
+                       <int>                                            <char>
+ 1:                        1  Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+ 2:                        0  Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+ 3:                        0  Fosl2(bZIP)/3T3L1-Fosl2-ChIP-Seq(GSE56872)/Homer
+ 4:                        0  Fosl2(bZIP)/3T3L1-Fosl2-ChIP-Seq(GSE56872)/Homer
+ 5:                        7  Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+ 6:                        0  Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+ 7:                        0  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+ 8:                        0  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+ 9:                        7  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+10:                        0               JunD(bZIP)/K562-JunD-ChIP-Seq/Homer
+11:                        8       Fos(bZIP)/TSC-Fos-ChIP-Seq(GSE110950)/Homer
+12:                        0               JunD(bZIP)/K562-JunD-ChIP-Seq/Homer
+13:                        7  Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+14:                        0  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+15:                        8    Fra1(bZIP)/BT549-Fra1-ChIP-Seq(GSE46166)/Homer
+16:                        0               JunD(bZIP)/K562-JunD-ChIP-Seq/Homer
+17:                        7  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+18:                        0  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+19:                        7    Fra1(bZIP)/BT549-Fra1-ChIP-Seq(GSE46166)/Homer
+20:                        0  AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+21:                        7 Fra2(bZIP)/Striatum-Fra2-ChIP-Seq(GSE43429)/Homer
+22:                        7 Fra2(bZIP)/Striatum-Fra2-ChIP-Seq(GSE43429)/Homer
+    n_AP1_standard_BH_lt_005                                        best_motif
+                       <int>                                            <char>
+    best_q_reported best_standard_BH_approx best_fold_enrichment
+              <num>                   <num>                <num>
+ 1:          0.0133            1.327110e-02            6.8571429
+ 2:          1.0000            1.000000e+00            1.4233937
+ 3:          1.0000            1.000000e+00            0.0000000
+ 4:          1.0000            1.000000e+00            0.0000000
+ 5:          0.0000            7.391740e-08            5.8319328
+ 6:          1.0000            1.000000e+00            1.1815068
+ 7:          0.8379            8.339706e-01            1.7002012
+ 8:          1.0000            1.000000e+00            0.7316017
+ 9:          0.0000            5.398676e-06            2.4875240
+10:          1.0000            1.000000e+00            1.3120567
+11:          0.0000           2.449594e-129            3.3711340
+12:          0.1054            1.053616e-01            1.4727273
+13:          0.0000            1.506342e-10            7.0357143
+14:          0.6795            5.771758e-01            1.3347458
+15:          0.0000            2.238827e-27            3.2991914
+16:          0.9301            9.304228e-01            1.5043478
+17:          0.0000            5.229139e-07            2.9671458
+18:          0.9494            9.069018e-01            1.2392796
+19:          0.0000            1.057104e-10            3.4782609
+20:          0.9412            9.278536e-01            1.1716843
+21:          0.0000            3.665910e-05            2.8934169
+22:          0.0000            5.939553e-09            3.3343750
+    best_q_reported best_standard_BH_approx best_fold_enrichment
+              <num>                   <num>                <num>

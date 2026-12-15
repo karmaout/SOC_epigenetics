@@ -1,0 +1,2 @@
+PASS: 12 barcode lists, 4 BAM read-group sets, 4 ATACorrect and 4 FootprintScores commands, 2 BINDetect commands, and 1682 original change scores match the corrected tables.
+AP-1 directions: {'BLA': ['PR higher'], 'PC': ['PR higher', 'UR higher']}

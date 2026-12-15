@@ -1,0 +1,23 @@
+{
+  "original_Fos_positive_DAR_matches": [
+    {
+      "region": "BLA",
+      "n_peaks": 3848,
+      "max_difference": {
+        "logFC": 1.7319479184152442e-14,
+        "PValue": 5.385190626761016e-08,
+        "FDR": 2.852170610800897e-09
+      }
+    },
+    {
+      "region": "PC",
+      "n_peaks": 7851,
+      "max_difference": {
+        "logFC": 1.7463808177353712e-13,
+        "PValue": 4.903948918055789e-07,
+        "FDR": 1.513460341495687e-07
+      }
+    }
+  ],
+  "RDS_md5_unchanged": true
+}

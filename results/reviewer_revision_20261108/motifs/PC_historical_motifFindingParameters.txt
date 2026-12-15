@@ -1,0 +1,1 @@
+cmd = /gpfs/home/tqin/PC_VGLUT1_DEG_peaks.bed /gpfs/home/tqin/mRatBN7/fasta/genome.fa ./PC_Peak_Analysis

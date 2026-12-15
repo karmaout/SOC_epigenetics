@@ -1,0 +1,10 @@
+{
+  "region": "PC",
+  "n_peaks_input": 109395,
+  "n_targets_retained": 109395,
+  "n_controls_retained": 97925,
+  "n_motif_entries": 1049,
+  "n_distinct_motif_names": 1047,
+  "input_hashes_match": true,
+  "known_results_sha256": "1f6c680150000488ade4e059036a685555793e739093ed30543a24d4f00d03dc"
+}

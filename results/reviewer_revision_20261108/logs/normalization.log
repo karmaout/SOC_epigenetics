@@ -1,0 +1,8 @@
+   region                      contrast n_tested  n_up n_down
+   <char>                        <char>    <int> <int>  <int>
+1:    BLA          FosPositive_PR_vs_UR     3848     0      0
+2:    BLA          FosNegative_PR_vs_UR   101454     0      0
+3:    BLA PR_FosPositive_vs_FosNegative    92774     0      0
+4:     PC          FosPositive_PR_vs_UR     7851     0      0
+5:     PC          FosNegative_PR_vs_UR   108274     0      0
+6:     PC PR_FosPositive_vs_FosNegative   101818     0      1

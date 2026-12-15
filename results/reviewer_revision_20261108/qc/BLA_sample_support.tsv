@@ -1,0 +1,13 @@
+key	library_id	behavior_group	fos	n_cells	low_cells_lt5	rna_counts	atac_counts
+"90BLA__Fos_negative"	"90BLA"	"U_R"	"Fos_negative"	91	FALSE	776931	620750
+"90BLA__Fos_positive"	"90BLA"	"U_R"	"Fos_positive"	3	TRUE	27021	30682
+"93BLA__Fos_negative"	"93BLA"	"U_R"	"Fos_negative"	149	FALSE	807533	1236883
+"93BLA__Fos_positive"	"93BLA"	"U_R"	"Fos_positive"	7	FALSE	36374	74043
+"95BLA__Fos_negative"	"95BLA"	"U_R"	"Fos_negative"	172	FALSE	2127785	2389826
+"95BLA__Fos_positive"	"95BLA"	"U_R"	"Fos_positive"	7	FALSE	100178	97465
+"02BLA__Fos_negative"	"02BLA"	"P_R"	"Fos_negative"	172	FALSE	1762806	1752231
+"02BLA__Fos_positive"	"02BLA"	"P_R"	"Fos_positive"	1	TRUE	9027	16657
+"82BLA__Fos_negative"	"82BLA"	"P_R"	"Fos_negative"	914	FALSE	7287992	9301445
+"82BLA__Fos_positive"	"82BLA"	"P_R"	"Fos_positive"	30	FALSE	206203	301891
+"91BLA__Fos_negative"	"91BLA"	"P_R"	"Fos_negative"	1350	FALSE	8864472	15048362
+"91BLA__Fos_positive"	"91BLA"	"P_R"	"Fos_positive"	24	FALSE	180668	335466

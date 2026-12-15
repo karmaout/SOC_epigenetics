@@ -1,0 +1,8 @@
+{
+  "RDS_md5_unchanged": true,
+  "differential_tables_verified": 24,
+  "complete_motif_runs_verified": 20,
+  "historical_motif_name_and_consensus_multiset_matches": true,
+  "sequence_input_and_result_hashes_verified": true,
+  "GC_count_logs_verified": true
+}

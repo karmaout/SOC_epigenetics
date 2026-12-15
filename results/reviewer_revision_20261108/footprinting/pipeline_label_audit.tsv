@@ -1,0 +1,5 @@
+region	condition	libraries	bam_read_groups_match	atacorrect_input_match	footprint_input_match
+BLA	U_R	90BLA,93BLA,95BLA	True	True	True
+BLA	P_R	02BLA,82BLA,91BLA	True	True	True
+PC	U_R	90PC,93PC,95PC	True	True	True
+PC	P_R	02PC,82PC,91PC	True	True	True

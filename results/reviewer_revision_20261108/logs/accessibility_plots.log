@@ -1,0 +1,27 @@
+Key: <region, contrast, scope, category, n_genes>
+    region                      contrast    scope      category n_genes
+    <char>                        <char>   <char>        <fctr>   <int>
+ 1:    BLA          FosNegative_PR_vs_UR promoter   Upregulated      28
+ 2:    BLA          FosNegative_PR_vs_UR promoter Downregulated     553
+ 3:    BLA          FosNegative_PR_vs_UR promoter       Non-DEG    8681
+ 4:    BLA          FosPositive_PR_vs_UR promoter       Non-DEG    1366
+ 5:    BLA PR_FosPositive_vs_FosNegative promoter   Upregulated       6
+ 6:    BLA PR_FosPositive_vs_FosNegative promoter       Non-DEG    8315
+ 7:     PC          FosNegative_PR_vs_UR promoter       Non-DEG   10453
+ 8:     PC          FosPositive_PR_vs_UR promoter       Non-DEG    4440
+ 9:     PC PR_FosPositive_vs_FosNegative promoter   Upregulated     239
+10:     PC PR_FosPositive_vs_FosNegative promoter Downregulated     165
+11:     PC PR_FosPositive_vs_FosNegative promoter       Non-DEG    9637
+     reference     target target_minus_reference
+         <num>      <num>                  <num>
+ 1: -0.2596437 -0.2112460            0.048397601
+ 2:  0.3051038  0.3036473           -0.001456525
+ 3:  0.0000000  0.0000000            0.000000000
+ 4:  0.0000000  0.0000000            0.000000000
+ 5: -0.3660386 -0.4104529           -0.044414282
+ 6:  0.0000000  0.0000000            0.000000000
+ 7:  0.0000000  0.0000000            0.000000000
+ 8:  0.0000000  0.0000000            0.000000000
+ 9:  0.1174373  0.1984050            0.080967701
+10: -0.1929765 -0.1757497            0.017226803
+11:  0.0000000  0.0000000            0.000000000

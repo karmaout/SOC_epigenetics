@@ -1,0 +1,42 @@
+    region                      contrast      gene_set reference n_genes
+    <char>                        <char>        <char>    <char>   <int>
+ 1:    BLA          FosPositive_PR_vs_UR   Upregulated   Non-DEG       0
+ 2:    BLA          FosPositive_PR_vs_UR Downregulated   Non-DEG       0
+ 3:    BLA          FosNegative_PR_vs_UR   Upregulated   Non-DEG      29
+ 4:    BLA          FosNegative_PR_vs_UR Downregulated   Non-DEG     574
+ 5:    BLA PR_FosPositive_vs_FosNegative   Upregulated   Non-DEG       6
+ 6:    BLA PR_FosPositive_vs_FosNegative Downregulated   Non-DEG       0
+ 7:     PC          FosPositive_PR_vs_UR   Upregulated   Non-DEG       0
+ 8:     PC          FosPositive_PR_vs_UR Downregulated   Non-DEG       0
+ 9:     PC          FosNegative_PR_vs_UR   Upregulated   Non-DEG       0
+10:     PC          FosNegative_PR_vs_UR Downregulated   Non-DEG       0
+11:     PC PR_FosPositive_vs_FosNegative   Upregulated   Non-DEG     251
+12:     PC PR_FosPositive_vs_FosNegative Downregulated   Non-DEG     177
+    n_genes_with_DAR n_reference_genes n_reference_with_DAR pvalue odds_ratio
+               <int>             <int>                <int>  <num>      <num>
+ 1:                0               557                    0     NA         NA
+ 2:                0               557                    0     NA         NA
+ 3:                0              9509                    0      1          0
+ 4:                0              9509                    0      1          0
+ 5:                0              8984                    0      1          0
+ 6:                0              8984                    0     NA         NA
+ 7:                0              2784                    0     NA         NA
+ 8:                0              2784                    0     NA         NA
+ 9:                0             11672                    0     NA         NA
+10:                0             11672                    0     NA         NA
+11:                0             10655                    0      1          0
+12:                0             10655                    0      1          0
+                                      interpretation BH_qvalue
+                                              <char>     <num>
+ 1:                      No genes in target category        NA
+ 2:                      No genes in target category        NA
+ 3: No DAR-positive genes; no enrichment information         1
+ 4: No DAR-positive genes; no enrichment information         1
+ 5: No DAR-positive genes; no enrichment information         1
+ 6:                      No genes in target category        NA
+ 7:                      No genes in target category        NA
+ 8:                      No genes in target category        NA
+ 9:                      No genes in target category        NA
+10:                      No genes in target category        NA
+11: No DAR-positive genes; no enrichment information         1
+12: No DAR-positive genes; no enrichment information         1

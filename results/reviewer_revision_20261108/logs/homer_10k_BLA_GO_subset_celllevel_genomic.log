@@ -1,0 +1,163 @@
+
+Selected Options:
+	Input file = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_celllevel_genomic_target.fa
+	Promoter Set = fasta
+	Output Directory = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_10k/BLA_GO_subset_celllevel_genomic
+	Will use FASTA files for motif finding
+		Target Sequences = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_celllevel_genomic_target.fa
+		Background Sequences = /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_celllevel_genomic_background.fa
+	Will not run homer for de novo motifs
+	Will Skip Gene Ontology Analysis
+	Using Binomial Distribution for p-values (instead of hypergeometric)
+	Using 2 CPUs
+	Using custom gene IDs for GO analysis
+	Parsing FASTA format files...
+	Found 71 sequences
+	Found 10000 sequences
+
+	Progress: Step4 - removing redundant promoters
+
+	Progress: Step5 - adjusting background sequences for GC/CpG content...
+
+	Sequences processed:
+		Auto detected maximum sequence length of 201 bp
+		10071 total
+
+	Frequency Bins: 0.2 0.25 0.3 0.35 0.4 0.45 0.5 0.6 0.7 0.8
+	Freq	Bin	Count
+	0.2	0	12
+	0.25	1	97
+	0.3	2	495
+	0.35	3	1237
+	0.4	4	2273
+	0.45	5	2304
+	0.5	6	2029
+	0.6	7	1508
+	0.7	8	98
+	0.8	9	18
+	Bin	# Targets	# Background	Background Weight
+	3	1	1236	0.107
+	4	7	2266	0.409
+	5	8	2296	0.461
+	6	17	2012	1.118
+	7	28	1480	2.504
+	8	5	93	7.115
+	9	5	13	50.899
+
+	Normalizing lower order oligos using homer2
+
+	Reading input files...
+	9467 total sequences read
+	Autonormalization: 1-mers (4 total)
+		A	24.19%	24.50%	0.987
+		C	25.81%	25.50%	1.012
+		G	25.81%	25.50%	1.012
+		T	24.19%	24.50%	0.987
+	Autonormalization: 2-mers (16 total)
+		AA	6.75%	6.29%	1.072
+		CA	7.38%	7.61%	0.970
+		GA	6.18%	6.43%	0.961
+		TA	3.86%	4.16%	0.928
+		AC	4.87%	5.38%	0.906
+		CC	7.53%	7.71%	0.978
+		GC	7.23%	5.99%	1.209
+		TC	6.18%	6.43%	0.961
+		AG	7.66%	7.93%	0.967
+		CG	3.23%	2.27%	1.428
+		GG	7.53%	7.71%	0.978
+		TG	7.38%	7.61%	0.970
+		AT	4.92%	4.90%	1.004
+		CT	7.66%	7.93%	0.967
+		GT	4.87%	5.38%	0.906
+		TT	6.75%	6.29%	1.072
+	Autonormalization: 3-mers (64 total)
+	Normalization weights can be found in file: /Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_10k/BLA_GO_subset_celllevel_genomic/seq.autonorm.tsv
+	Converging on autonormalization solution:
+	...............................................................................
+	Final normalization:	Autonormalization: 1-mers (4 total)
+		A	24.19%	24.33%	0.994
+		C	25.81%	25.67%	1.005
+		G	25.81%	25.67%	1.005
+		T	24.19%	24.33%	0.994
+	Autonormalization: 2-mers (16 total)
+		AA	6.75%	6.67%	1.011
+		CA	7.38%	7.34%	1.005
+		GA	6.18%	6.24%	0.991
+		TA	3.86%	4.07%	0.948
+		AC	4.87%	5.06%	0.962
+		CC	7.53%	7.60%	0.992
+		GC	7.23%	6.77%	1.068
+		TC	6.18%	6.24%	0.991
+		AG	7.66%	7.67%	0.999
+		CG	3.23%	3.06%	1.056
+		GG	7.53%	7.60%	0.992
+		TG	7.38%	7.34%	1.005
+		AT	4.92%	4.92%	1.000
+		CT	7.66%	7.67%	0.999
+		GT	4.87%	5.06%	0.962
+		TT	6.75%	6.67%	1.011
+	Autonormalization: 3-mers (64 total)
+
+	Progress: Step6 - Gene Ontology Enrichment Analysis
+	Skipping...
+
+	Progress: Step7 - Known motif enrichment
+
+	Reading input files...
+	9467 total sequences read
+	1049 motifs loaded
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 1049 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Preparing HTML output with sequence logos...
+		1 of 1049 (1e-5) Rfx5(HTH)/GM12878-Rfx5-ChIP-Seq(GSE31477)/Homer
+		2 of 1049 (1e-4) Mef2d(MADS)/Retina-Mef2d-ChIP-Seq(GSE61391)/Homer
+		3 of 1049 (1e-4) bZIP50(bZIP)/colamp-bZIP50-DAP-Seq(GSE60143)/Homer
+		4 of 1049 (1e-4) CRF4(AP2EREBP)/colamp-CRF4-DAP-Seq(GSE60143)/Homer
+		5 of 1049 (1e-4) RFX(HTH)/K562-RFX3-ChIP-Seq(SRA012198)/Homer
+		6 of 1049 (1e-3) Rfx2(HTH)/LoVo-RFX2-ChIP-Seq(GSE49402)/Homer
+		7 of 1049 (1e-3) TGA6(bZIP)/colamp-TGA6-DAP-Seq(GSE60143)/Homer
+		8 of 1049 (1e-3) ERF10(AP2EREBP)/col-ERF10-DAP-Seq(GSE60143)/Homer
+		9 of 1049 (1e-3) Maz(Zf)/HepG2-Maz-ChIP-Seq(GSE31477)/Homer
+		10 of 1049 (1e-3) ERF3(AP2EREBP)/colamp-ERF3-DAP-Seq(GSE60143)/Homer
+		11 of 1049 (1e-3) ERF5(AP2EREBP)/colamp-ERF5-DAP-Seq(GSE60143)/Homer
+		12 of 1049 (1e-3) NAM(NAC)/col-NAM-DAP-Seq(GSE60143)/Homer
+		13 of 1049 (1e-3) ERF13(AP2EREBP)/colamp-ERF13-DAP-Seq(GSE60143)/Homer
+		14 of 1049 (1e-3) CTCF(Zf)/CD4+-CTCF-ChIP-Seq(Barski_et_al.)/Homer
+		15 of 1049 (1e-3) FEA4(bZIP)/Corn-FEA4-ChIP-Seq(GSE61954)/Homer
+		16 of 1049 (1e-2) TGA10(bZIP)/colamp-TGA10-DAP-Seq(GSE60143)/Homer
+		17 of 1049 (1e-2) Mef2b(MADS)/HEK293-Mef2b.V5-ChIP-Seq(GSE67450)/Homer
+		18 of 1049 (1e-2) Rfx1(HTH)/NPC-H3K4me1-ChIP-Seq(GSE16256)/Homer
+		19 of 1049 (1e-2) BORIS(Zf)/K562-CTCFL-ChIP-Seq(GSE32465)/Homer
+		20 of 1049 (1e-2) TAGL1(MADS)/Tomato-TAGL1-ChIP-Seq(GSE116581)/Homer
+		21 of 1049 (1e-2) KLF17(Zf)/2cell-Klf17-CutnTag(GSE211845)/Homer
+		22 of 1049 (1e-2) TGA1(bZIP)/colamp-TGA1-DAP-Seq(GSE60143)/Homer
+		23 of 1049 (1e-2) Mef2c(MADS)/GM12878-Mef2c-ChIP-Seq(GSE32465)/Homer
+		24 of 1049 (1e-2) CArG(MADS)/PUER-Srf-ChIP-Seq(Sullivan_et_al.)/Homer
+		25 of 1049 (1e-2) SOL1(CPP)/colamp-SOL1-DAP-Seq(GSE60143)/Homer
+		26 of 1049 (1e-2) TGA9(bZIP)/colamp-TGA9-DAP-Seq(GSE60143)/Homer
+		27 of 1049 (1e-2) Zic(Zf)/Cerebellum-ZIC1.2-ChIP-Seq(GSE60731)/Homer
+		28 of 1049 (1e-2) ATHB24(ZFHD)/colamp-ATHB24-DAP-Seq(GSE60143)/Homer
+		29 of 1049 (1e-2) TCX2(CPP)/colamp-TCX2-DAP-Seq(GSE60143)/Homer
+		30 of 1049 (1e-2) ERF11(AP2EREBP)/col-ERF11-DAP-Seq(GSE60143)/Homer
+		31 of 1049 (1e-2) DLX5(Homeobox)/BasalGanglia-Dlx5-ChIP-seq(GSE124936)/Homer
+		32 of 1049 (1e-2) SVP(MADS)/col-SVP-DAP-Seq(GSE60143)/Homer
+		33 of 1049 (1e-2) Unknown-ESC-element(?)/mES-Nanog-ChIP-Seq(GSE11724)/Homer
+		34 of 1049 (1e-2) Lhx1(Homeobox)/EmbryoCarcinoma-Lhx1-ChIP-Seq(GSE70957)/Homer
+		35 of 1049 (1e-2) X-box(HTH)/NPC-H3K4me1-ChIP-Seq(GSE16256)/Homer
+		36 of 1049 (1e-2) ERF1(AP2EREBP)/colamp-ERF1-DAP-Seq(GSE60143)/Homer
+		37 of 1049 (1e-2) MYB88(MYB)/col-MYB88-DAP-Seq(GSE60143)/Homer
+		38 of 1049 (1e-2) Dlx3(Homeobox)/Kerainocytes-Dlx3-ChIP-Seq(GSE89884)/Homer
+		39 of 1049 (1e-2) ATHB34(ZFHD)/colamp-ATHB34-DAP-Seq(GSE60143)/Homer
+		40 of 1049 (1e-2) ZNF7(Zf)/HepG2-ZNF7.Flag-ChIP-Seq(Encode)/Homer
+		41 of 1049 (1e-2) Lhx2(Homeobox)/HFSC-Lhx2-ChIP-Seq(GSE48068)/Homer
+		42 of 1049 (1e-2) ESE1(AP2EREBP)/col-ESE1-DAP-Seq(GSE60143)/Homer
+		43 of 1049 (1e-2) ZSCAN22(Zf)/HEK293-ZSCAN22.GFP-ChIP-Seq(GSE58341)/Homer
+		44 of 1049 (1e-2) ETS(ETS)/Promoter/Homer
+
+	Progress: Step8 - De novo motif finding (HOMER)
+	Skipping...
+	Job finished
+

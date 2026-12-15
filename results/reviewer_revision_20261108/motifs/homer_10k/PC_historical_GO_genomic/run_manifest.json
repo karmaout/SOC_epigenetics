@@ -1,0 +1,29 @@
+{
+  "region": "PC",
+  "gene_set": "historical_GO",
+  "background": "genomic",
+  "n_target": 375,
+  "n_background": 9999,
+  "n_known_motifs": 1049,
+  "background_pool": 10000,
+  "background_seed": 20261108,
+  "command": [
+    "/private/tmp/soc_homer_20261108/bin/findMotifs.pl",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/PC_historical_GO_genomic_target.fa",
+    "fasta",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_10k/PC_historical_GO_genomic",
+    "-fastaBg",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/PC_historical_GO_genomic_background.fa",
+    "-nomotif",
+    "-nogo",
+    "-b",
+    "-mset",
+    "all",
+    "-p",
+    "2",
+    "-nofacts"
+  ],
+  "target_sha256": "4d77a0b97188608797a42f3653277f66288b41587aa19ce2fd1496a4b299b04f",
+  "background_sha256": "df610ffd6fd7161703e3ec2ab07fe4e92bd2e358c276644c236d9d8f787862fd",
+  "result_sha256": "8be8d5cce5049f066473370c2c08ebd291013afee88860da057476dc3aa86828"
+}

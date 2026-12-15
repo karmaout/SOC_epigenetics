@@ -1,0 +1,70 @@
+{
+  "reference": "/gpfs/home/tqin/mRatBN7/fasta/genome.fa",
+  "genomic_seed": 20261108,
+  "genomic_sequences": 100000,
+  "homer_size": 200,
+  "sequence_length": 201,
+  "coordinate_rule": "bed2pos start+1; floor center; inclusive center-100 to center+100",
+  "targets": [
+    {
+      "set": "BLA_GO_subset_celllevel",
+      "sequences": 71,
+      "input_sha256": "18989d80a41db3f53bc8a393884d0492414ae25011cda9ccdf6d30e43e6de86a"
+    },
+    {
+      "set": "BLA_GO_subset_pseudobulk",
+      "sequences": 14,
+      "input_sha256": "4ccdc07f6ee4f8686ffeba2af47c0ebb3f1a82e81f39871ad9b6afe61284e7a5"
+    },
+    {
+      "set": "BLA_accessible_background",
+      "sequences": 106444,
+      "input_sha256": "447a869bee0a6cbcef85220691992f08e66d73f4713128c52f9504f86a736092"
+    },
+    {
+      "set": "BLA_all_DEG_celllevel",
+      "sequences": 290,
+      "input_sha256": "2b51cb884bb9a2c6e85ca7e5e83a2619d61b632266ee8c43ddebb6d4f00e4464"
+    },
+    {
+      "set": "BLA_all_DEG_pseudobulk",
+      "sequences": 81,
+      "input_sha256": "81f0c10db12794152f603b946e8d2defff35a53bcf3d6e6ec53190ba82d59019"
+    },
+    {
+      "set": "BLA_historical_GO",
+      "sequences": 325,
+      "input_sha256": "17eea22ceebea443500dddd573d5261ec6e275fb3a3b369cdd3b290f00bc85a0"
+    },
+    {
+      "set": "PC_GO_subset_celllevel",
+      "sequences": 256,
+      "input_sha256": "0af2dcdc47c0c1214b63b2515b3744e7d81c6eea70de4866a9fbdf6e62e9f4a4"
+    },
+    {
+      "set": "PC_GO_subset_pseudobulk",
+      "sequences": 292,
+      "input_sha256": "7bd52e1fd867512d2cc73b9c4e77dbbbb233b6aee2b8c6a0718c929326b8e219"
+    },
+    {
+      "set": "PC_accessible_background",
+      "sequences": 109395,
+      "input_sha256": "0d3a9c5e7b257929122cfd7b3b4f45899759b6230ef4dedc3c91dec7ab68dc8e"
+    },
+    {
+      "set": "PC_all_DEG_celllevel",
+      "sequences": 984,
+      "input_sha256": "7ec4e45280525671a4eddca8afadbef1d4f76d0bfff2907ee758c3fc3be7b7b5"
+    },
+    {
+      "set": "PC_all_DEG_pseudobulk",
+      "sequences": 4199,
+      "input_sha256": "86b7e5c3c00ad947907bfe5957d19b4ae85a014f2d80bd273ffea6557f6d2ff4"
+    },
+    {
+      "set": "PC_historical_GO",
+      "sequences": 375,
+      "input_sha256": "c088fb63b70de06f0783d0e8568b6473f8a0fb603a11d6346b095f6d9fc3d07c"
+    }
+  ]
+}

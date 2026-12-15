@@ -1,0 +1,102 @@
+[
+  {
+    "run": "BLA_GO_subset_celllevel_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_GO_subset_celllevel_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_GO_subset_pseudobulk_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_GO_subset_pseudobulk_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_all_DEG_celllevel_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_all_DEG_celllevel_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_all_DEG_pseudobulk_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_all_DEG_pseudobulk_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_historical_GO_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "BLA_historical_GO_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_GO_subset_celllevel_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_GO_subset_celllevel_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_GO_subset_pseudobulk_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_GO_subset_pseudobulk_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_all_DEG_celllevel_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_all_DEG_celllevel_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_all_DEG_pseudobulk_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_all_DEG_pseudobulk_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_historical_GO_accessible",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  },
+  {
+    "run": "PC_historical_GO_genomic",
+    "motif_names_and_output_consensus_match_historical": true,
+    "n_motifs": 1049
+  }
+]

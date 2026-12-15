@@ -1,0 +1,29 @@
+{
+  "region": "BLA",
+  "gene_set": "GO_subset_pseudobulk",
+  "background": "genomic",
+  "n_target": 14,
+  "n_background": 10000,
+  "n_known_motifs": 1049,
+  "background_pool": 10000,
+  "background_seed": 20261108,
+  "command": [
+    "/private/tmp/soc_homer_20261108/bin/findMotifs.pl",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_pseudobulk_genomic_target.fa",
+    "fasta",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/homer_10k/BLA_GO_subset_pseudobulk_genomic",
+    "-fastaBg",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/reviewer_revision_20261108/motifs/prepared/BLA_GO_subset_pseudobulk_genomic_background.fa",
+    "-nomotif",
+    "-nogo",
+    "-b",
+    "-mset",
+    "all",
+    "-p",
+    "2",
+    "-nofacts"
+  ],
+  "target_sha256": "33f5803780f89629b5ba770de444450cd4866e1ac6dcbaee62abdd0520b9d7e3",
+  "background_sha256": "afdc895443eaa812bee4fc1bc1d164b2975812755a88983334f3097c12f1bc6e",
+  "result_sha256": "691ca17a3fabd44602195df911e2463d0f11aefdf47ada65a3bb25f50e28dd7c"
+}

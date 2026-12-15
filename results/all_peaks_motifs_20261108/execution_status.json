@@ -1,0 +1,15 @@
+{
+  "completed_utc": "2026-11-08T17:47:48.787355+00:00",
+  "execution_backend": "local",
+  "hpc_attempted_array": "286616",
+  "hpc_job_states": [
+    "EXIT",
+    "EXIT"
+  ],
+  "hpc_outcome": "Both jobs canceled while still pending after the identical local analyses completed",
+  "local_regions_validated": [
+    "BLA",
+    "PC"
+  ],
+  "hpc_project": "/gpfs/home/tqin/organized/projects/SOC_all_peaks_motifs_20261108"
+}

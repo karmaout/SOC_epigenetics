@@ -1,0 +1,26 @@
+{
+  "region": "PC",
+  "execution": "local fallback: HPC array 286616 pending with no suitable hosts",
+  "host": "Tians-MacBook-Pro.local",
+  "architecture": "arm64",
+  "command": [
+    "/private/tmp/soc_homer_20261108/bin/findMotifs.pl",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/all_peaks_motifs_20261108/inputs/PC_all_peaks.fa",
+    "fasta",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/all_peaks_motifs_20261108/homer/PC",
+    "-fastaBg",
+    "/Users/tianq/Bioinfo/Ph.D projects/SOC_epigenetics/results/all_peaks_motifs_20261108/inputs/shared_genomic_background.fa",
+    "-nomotif",
+    "-nogo",
+    "-b",
+    "-mset",
+    "all",
+    "-p",
+    "4",
+    "-nofacts",
+    "-keepFiles"
+  ],
+  "started_utc": "2026-11-08T17:23:20.287953+00:00",
+  "database_sha256": "301ddd59553fb5ea922f6d2f1dd76a6c543e0a96583783d98327aef8b8f93bbe",
+  "finished_utc": "2026-11-08T17:45:56.797225+00:00"
+}

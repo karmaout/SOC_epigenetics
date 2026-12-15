@@ -1,0 +1,18 @@
+{
+  "recovered_from": "/gpfs/home/tqin/software/homer",
+  "installed_version": "v5.1",
+  "archive_sha256": "e98a78352fbefa17c15aedf3aa98f9ddf6b62549085e07887885310bc9cbca10",
+  "known_motifs_sha256": "301ddd59553fb5ea922f6d2f1dd76a6c543e0a96583783d98327aef8b8f93bbe",
+  "local_changes": "Only installation paths in Perl scripts and native compilation of homer2/homerTools",
+  "build_objects": [
+    "homer2.o",
+    "Motif2.o",
+    "Hashtable.o",
+    "statistics.o",
+    "homerTools.o",
+    "SeqTag.o",
+    "Clustering.o"
+  ],
+  "compiler": "g++ (Apple clang), -O2",
+  "motif_test": "binomial; GC and 3-mer normalization; BH within each run; all known collection"
+}

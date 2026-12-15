@@ -1,0 +1,235 @@
+Loading BLA
+BLA FosPositive_PR_vs_UR all_cells RNA
+BLA FosPositive_PR_vs_UR all_cells ATAC
+BLA FosPositive_PR_vs_UR min5_cells_sensitivity RNA
+BLA FosPositive_PR_vs_UR min5_cells_sensitivity ATAC
+BLA FosNegative_PR_vs_UR all_cells RNA
+BLA FosNegative_PR_vs_UR all_cells ATAC
+BLA FosNegative_PR_vs_UR min5_cells_sensitivity RNA
+BLA FosNegative_PR_vs_UR min5_cells_sensitivity ATAC
+BLA PR_FosPositive_vs_FosNegative all_cells RNA
+BLA PR_FosPositive_vs_FosNegative all_cells ATAC
+BLA PR_FosPositive_vs_FosNegative min5_cells_sensitivity RNA
+BLA PR_FosPositive_vs_FosNegative min5_cells_sensitivity ATAC
+For a (much!) faster implementation of the Wilcoxon Rank Sum Test,
+(default method for FindMarkers) please install the presto package
+--------------------------------------------
+install.packages('devtools')
+devtools::install_github('immunogenomics/presto')
+--------------------------------------------
+After installation of presto, Seurat will automatically use the more 
+efficient implementation (no further action necessary).
+This message will be shown once per session
+Loading PC
+PC FosPositive_PR_vs_UR all_cells RNA
+PC FosPositive_PR_vs_UR all_cells ATAC
+PC FosPositive_PR_vs_UR min5_cells_sensitivity RNA
+PC FosPositive_PR_vs_UR min5_cells_sensitivity ATAC
+PC FosNegative_PR_vs_UR all_cells RNA
+PC FosNegative_PR_vs_UR all_cells ATAC
+PC FosNegative_PR_vs_UR min5_cells_sensitivity RNA
+PC FosNegative_PR_vs_UR min5_cells_sensitivity ATAC
+PC PR_FosPositive_vs_FosNegative all_cells RNA
+PC PR_FosPositive_vs_FosNegative all_cells ATAC
+PC PR_FosPositive_vs_FosNegative min5_cells_sensitivity RNA
+PC PR_FosPositive_vs_FosNegative min5_cells_sensitivity ATAC
+                                                              region
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                           BLA
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                          BLA
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA              BLA
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC             BLA
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                           BLA
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                          BLA
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA              BLA
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC             BLA
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                  BLA
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC                 BLA
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA     BLA
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC    BLA
+PC_FosPositive_PR_vs_UR_all_cells_RNA                             PC
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                            PC
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                PC
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC               PC
+PC_FosNegative_PR_vs_UR_all_cells_RNA                             PC
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                            PC
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                PC
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC               PC
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                    PC
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                   PC
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA       PC
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC      PC
+                                                                                   contrast
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                                 FosPositive_PR_vs_UR
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                                FosPositive_PR_vs_UR
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                    FosPositive_PR_vs_UR
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                   FosPositive_PR_vs_UR
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                                 FosNegative_PR_vs_UR
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                                FosNegative_PR_vs_UR
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                    FosNegative_PR_vs_UR
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                   FosNegative_PR_vs_UR
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA               PR_FosPositive_vs_FosNegative
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC              PR_FosPositive_vs_FosNegative
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA  PR_FosPositive_vs_FosNegative
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC PR_FosPositive_vs_FosNegative
+PC_FosPositive_PR_vs_UR_all_cells_RNA                                  FosPositive_PR_vs_UR
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                                 FosPositive_PR_vs_UR
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                     FosPositive_PR_vs_UR
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                    FosPositive_PR_vs_UR
+PC_FosNegative_PR_vs_UR_all_cells_RNA                                  FosNegative_PR_vs_UR
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                                 FosNegative_PR_vs_UR
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                     FosNegative_PR_vs_UR
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                    FosNegative_PR_vs_UR
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                PR_FosPositive_vs_FosNegative
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC               PR_FosPositive_vs_FosNegative
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA   PR_FosPositive_vs_FosNegative
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC  PR_FosPositive_vs_FosNegative
+                                                                            analysis
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                                     all_cells
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                                    all_cells
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA           min5_cells_sensitivity
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC          min5_cells_sensitivity
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                                     all_cells
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                                    all_cells
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA           min5_cells_sensitivity
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC          min5_cells_sensitivity
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                            all_cells
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC                           all_cells
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA  min5_cells_sensitivity
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC min5_cells_sensitivity
+PC_FosPositive_PR_vs_UR_all_cells_RNA                                      all_cells
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                                     all_cells
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA            min5_cells_sensitivity
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC           min5_cells_sensitivity
+PC_FosNegative_PR_vs_UR_all_cells_RNA                                      all_cells
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                                     all_cells
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA            min5_cells_sensitivity
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC           min5_cells_sensitivity
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                             all_cells
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                            all_cells
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA   min5_cells_sensitivity
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC  min5_cells_sensitivity
+                                                              assay n_target
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                          RNA        3
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                        ATAC        3
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA             RNA        2
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC           ATAC        2
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                          RNA        3
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                        ATAC        3
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA             RNA        3
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC           ATAC        3
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                 RNA        3
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC               ATAC        3
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA    RNA        2
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC  ATAC        2
+PC_FosPositive_PR_vs_UR_all_cells_RNA                           RNA        3
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                         ATAC        3
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA              RNA        3
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC            ATAC        3
+PC_FosNegative_PR_vs_UR_all_cells_RNA                           RNA        3
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                         ATAC        3
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA              RNA        3
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC            ATAC        3
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                  RNA        3
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                ATAC        3
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA     RNA        3
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC   ATAC        3
+                                                              n_reference
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                                  3
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                                 3
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                     2
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                    2
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                                  3
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                                 3
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                     3
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                    3
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                         3
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC                        3
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA            2
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC           2
+PC_FosPositive_PR_vs_UR_all_cells_RNA                                   3
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                                  3
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                      2
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                     2
+PC_FosNegative_PR_vs_UR_all_cells_RNA                                   3
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                                  3
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                      3
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                     3
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                          3
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                         3
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA             3
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC            3
+                                                              n_tested n_up
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                            1544    0
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                           3848    0
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA               3546    0
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC             23060    1
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                           11298   30
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                         101454    0
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA              11298   30
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC            101454    0
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                   9980    6
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC                 92774    0
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA     12463   30
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC   104873    0
+PC_FosPositive_PR_vs_UR_all_cells_RNA                             5144    0
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                            7851    0
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                6170    0
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC              16078    0
+PC_FosNegative_PR_vs_UR_all_cells_RNA                            13228    0
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                          108274    0
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA               13228    0
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC             108274    0
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                   12572  260
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                 101818    0
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA      12572  260
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC    101818    0
+                                                              n_down n_fdr
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                             0     0
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                            0     0
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                0     0
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC               0     1
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                           660   690
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                            0     0
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA              660   690
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC               0     0
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                    0     6
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC                   0     0
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA       9    39
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC      0     0
+PC_FosPositive_PR_vs_UR_all_cells_RNA                              0     0
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                             0     0
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                 0     0
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                0     0
+PC_FosNegative_PR_vs_UR_all_cells_RNA                              0     0
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                             0     0
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                 0     0
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                0     0
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                   190   480
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                    1     1
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA      190   480
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC       1     1
+                                                              min_cells
+BLA_FosPositive_PR_vs_UR_all_cells_RNA                                1
+BLA_FosPositive_PR_vs_UR_all_cells_ATAC                               1
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                   7
+BLA_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                  7
+BLA_FosNegative_PR_vs_UR_all_cells_RNA                               91
+BLA_FosNegative_PR_vs_UR_all_cells_ATAC                              91
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                  91
+BLA_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                 91
+BLA_PR_FosPositive_vs_FosNegative_all_cells_RNA                       1
+BLA_PR_FosPositive_vs_FosNegative_all_cells_ATAC                      1
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA         24
+BLA_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC        24
+PC_FosPositive_PR_vs_UR_all_cells_RNA                                 3
+PC_FosPositive_PR_vs_UR_all_cells_ATAC                                3
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_RNA                   12
+PC_FosPositive_PR_vs_UR_min5_cells_sensitivity_ATAC                  12
+PC_FosNegative_PR_vs_UR_all_cells_RNA                               337
+PC_FosNegative_PR_vs_UR_all_cells_ATAC                              337
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_RNA                  337
+PC_FosNegative_PR_vs_UR_min5_cells_sensitivity_ATAC                 337
+PC_PR_FosPositive_vs_FosNegative_all_cells_RNA                       12
+PC_PR_FosPositive_vs_FosNegative_all_cells_ATAC                      12
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_RNA          12
+PC_PR_FosPositive_vs_FosNegative_min5_cells_sensitivity_ATAC         12
